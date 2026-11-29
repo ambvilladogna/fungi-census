@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-11-28T01:15:16.060Z",
-  "totalSpecies": 626,
-  "totalSamples": 2414,
+  "generatedAt": "2026-11-29T17:05:51.032Z",
+  "totalSpecies": 627,
+  "totalSamples": 2415,
   "species": [
     {
       "genus": "Flammulina",
@@ -9261,7 +9261,7 @@
         "collectionDate": "2026-11-27",
         "collector": "Antonio Guana",
         "locality": "Ronchi Alti, Ardesio",
-        "localityCoordinates": "",
+        "localityCoordinates": "45.941608, 9.937295",
         "habitat": "Prato",
         "determiner": "Antonio Guana",
         "_tipo": "raccolto"
@@ -9305,7 +9305,7 @@
         "collectionDate": "2026-11-27",
         "collector": "Antonio Guana",
         "locality": "Ronchi Alti, Ardesio",
-        "localityCoordinates": "",
+        "localityCoordinates": "45.941608, 9.937295",
         "habitat": "Prato",
         "determiner": "Antonio Guana",
         "_tipo": "raccolto"
@@ -27697,6 +27697,52 @@
         "localityCoordinates": "45.896485, 9.934566",
         "habitat": "Tronchi morti latifoglie",
         "determiner": "Pierino Bigoni",
+        "_tipo": "raccolto"
+      }
+    },
+    {
+      "genus": "Hygrophorus",
+      "species": "pratensis",
+      "fullName": "Hygrophorus pratensis",
+      "lineage": "regno: Fungi > phylum: Basidiomycota > classe: Agaricomycetes > ordine: Agaricales > famiglia: Cuphophyllaceae",
+      "authority": "(Pers.) Fr. 1836",
+      "currentName": "Cuphophyllus pratensis",
+      "currentAuthority": "(Pers.) Bon 1985",
+      "totalSamples": 1,
+      "monthlyCount": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      "earliestDate": "11-28",
+      "earliestDayOfYear": 333,
+      "earliestSample": {
+        "collectionDate": "2026-11-28",
+        "collector": "Pietro Centenari",
+        "locality": "Cascina Bianca, Rovetta",
+        "localityCoordinates": "45.907083, 9.981972",
+        "habitat": "Prato a bordo bosco con faggio e altre latifoglie",
+        "determiner": "Pietro Centenari",
+        "_tipo": "raccolto"
+      },
+      "latestDate": "11-28",
+      "latestDayOfYear": 333,
+      "latestSample": {
+        "collectionDate": "2026-11-28",
+        "collector": "Pietro Centenari",
+        "locality": "Cascina Bianca, Rovetta",
+        "localityCoordinates": "45.907083, 9.981972",
+        "habitat": "Prato a bordo bosco con faggio e altre latifoglie",
+        "determiner": "Pietro Centenari",
         "_tipo": "raccolto"
       }
     },

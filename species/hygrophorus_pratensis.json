@@ -1,0 +1,65 @@
+{
+  "nomeCompleto": "Hygrophorus pratensis",
+  "autore": "(Pers.) Fr. 1836",
+  "filogenesi": "regno: Fungi > phylum: Basidiomycota > classe: Agaricomycetes > ordine: Agaricales > famiglia: Cuphophyllaceae",
+  "nomeCorrente": "Cuphophyllus pratensis",
+  "autoreCorrente": "(Pers.) Bon 1985",
+  "campioniRaccolti": [
+    {
+      "collectionDate": "2026-11-28",
+      "collector": "Pietro Centenari",
+      "locality": "Cascina Bianca, Rovetta",
+      "localityCoordinates": "45.907083, 9.981972",
+      "habitat": "Prato a bordo bosco con faggio e altre latifoglie",
+      "determiner": "Pietro Centenari"
+    }
+  ],
+  "campioniExsiccata": [],
+  "fenologia": {
+    "raccoltaPiuPrecoce": "11-28",
+    "raccoltaPiuTarda": "11-28",
+    "campioniPerMese": [
+      {
+        "gen": 0
+      },
+      {
+        "feb": 0
+      },
+      {
+        "mar": 0
+      },
+      {
+        "apr": 0
+      },
+      {
+        "mag": 0
+      },
+      {
+        "giu": 0
+      },
+      {
+        "lug": 0
+      },
+      {
+        "ago": 0
+      },
+      {
+        "set": 0
+      },
+      {
+        "ott": 0
+      },
+      {
+        "nov": 1
+      },
+      {
+        "dic": 0
+      }
+    ]
+  },
+  "statistiche": {
+    "totaleCampioni": 1,
+    "campioniRaccolti": 1,
+    "campioniExsiccata": 0
+  }
+}

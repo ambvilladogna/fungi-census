@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-27T01:15:24.164Z",
+  "generatedAt": "2026-11-29T17:05:51.244Z",
   "corpus": [
     {
       "type": "genus",
@@ -735,7 +735,9 @@
       "value": "Cuphophyllus",
       "matchSpecies": [
         "Camarophyllus virgineus",
-        "Cuphophyllus virgineus"
+        "Cuphophyllus pratensis",
+        "Cuphophyllus virgineus",
+        "Hygrophorus pratensis"
       ]
     },
     {
@@ -1184,6 +1186,7 @@
       "type": "genus",
       "value": "Hygrophorus",
       "matchSpecies": [
+        "Cuphophyllus pratensis",
         "Hygrophorus agathosmus",
         "Hygrophorus atramentosus",
         "Hygrophorus capreolarius",
@@ -1195,6 +1198,7 @@
         "Hygrophorus lucorum",
         "Hygrophorus marzuolus",
         "Hygrophorus poetarum",
+        "Hygrophorus pratensis",
         "Hygrophorus pudorinus",
         "Hygrophorus pustulatus",
         "Hygrophorus speciosus"
@@ -4320,6 +4324,14 @@
     },
     {
       "type": "species",
+      "value": "Cuphophyllus pratensis",
+      "matchSpecies": [
+        "Cuphophyllus pratensis",
+        "Hygrophorus pratensis"
+      ]
+    },
+    {
+      "type": "species",
       "value": "Cuphophyllus virgineus",
       "matchSpecies": [
         "Camarophyllus virgineus",
@@ -5155,6 +5167,14 @@
       "value": "Hygrophorus poetarum",
       "matchSpecies": [
         "Hygrophorus poetarum"
+      ]
+    },
+    {
+      "type": "species",
+      "value": "Hygrophorus pratensis",
+      "matchSpecies": [
+        "Cuphophyllus pratensis",
+        "Hygrophorus pratensis"
       ]
     },
     {
@@ -8514,7 +8534,9 @@
       "value": "Cuphophyllaceae",
       "matchSpecies": [
         "Camarophyllus virgineus",
-        "Cuphophyllus virgineus"
+        "Cuphophyllus pratensis",
+        "Cuphophyllus virgineus",
+        "Hygrophorus pratensis"
       ]
     },
     {
@@ -9704,6 +9726,7 @@
         "Crepidotus mollis",
         "Crepidotus variabilis",
         "Crucibulum laeve",
+        "Cuphophyllus pratensis",
         "Cuphophyllus virgineus",
         "Cyathus striatus",
         "Cyclocybe cylindracea",
@@ -9764,6 +9787,7 @@
         "Hygrophorus lucorum",
         "Hygrophorus marzuolus",
         "Hygrophorus poetarum",
+        "Hygrophorus pratensis",
         "Hygrophorus pudorinus",
         "Hygrophorus pustulatus",
         "Hygrophorus speciosus",
@@ -10673,6 +10697,7 @@
         "Crepidotus mollis",
         "Crepidotus variabilis",
         "Crucibulum laeve",
+        "Cuphophyllus pratensis",
         "Cuphophyllus virgineus",
         "Cyanoboletus pulverulentus",
         "Cyanosporus caesius",
@@ -10769,6 +10794,7 @@
         "Hygrophorus lucorum",
         "Hygrophorus marzuolus",
         "Hygrophorus poetarum",
+        "Hygrophorus pratensis",
         "Hygrophorus pudorinus",
         "Hygrophorus pustulatus",
         "Hygrophorus speciosus",
@@ -11556,6 +11582,7 @@
         "Crepidotus mollis",
         "Crepidotus variabilis",
         "Crucibulum laeve",
+        "Cuphophyllus pratensis",
         "Cuphophyllus virgineus",
         "Cyanoboletus pulverulentus",
         "Cyanosporus caesius",
@@ -11655,6 +11682,7 @@
         "Hygrophorus lucorum",
         "Hygrophorus marzuolus",
         "Hygrophorus poetarum",
+        "Hygrophorus pratensis",
         "Hygrophorus pudorinus",
         "Hygrophorus pustulatus",
         "Hygrophorus speciosus",
@@ -12294,6 +12322,7 @@
         "Crepidotus mollis",
         "Crepidotus variabilis",
         "Crucibulum laeve",
+        "Cuphophyllus pratensis",
         "Cuphophyllus virgineus",
         "Cyanoboletus pulverulentus",
         "Cyanosporus caesius",
@@ -12403,6 +12432,7 @@
         "Hygrophorus lucorum",
         "Hygrophorus marzuolus",
         "Hygrophorus poetarum",
+        "Hygrophorus pratensis",
         "Hygrophorus pudorinus",
         "Hygrophorus pustulatus",
         "Hygrophorus speciosus",

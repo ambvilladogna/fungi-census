@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-11-28T01:15:15.992Z",
-  "totalSpecies": 626,
-  "totalSamples": 2195,
+  "generatedAt": "2026-11-29T17:05:50.962Z",
+  "totalSpecies": 627,
+  "totalSamples": 2196,
   "species": [
     {
       "genus": "Abortiporus",
@@ -2159,6 +2159,15 @@
       "fullName": "Hygrophorus poetarum",
       "lineage": "regno: Fungi > phylum: Basidiomycota > classe: Agaricomycetes > ordine: Agaricales > famiglia: Hygrophoraceae",
       "authority": "R. Heim 1948"
+    },
+    {
+      "genus": "Hygrophorus",
+      "species": "pratensis",
+      "fullName": "Hygrophorus pratensis",
+      "lineage": "regno: Fungi > phylum: Basidiomycota > classe: Agaricomycetes > ordine: Agaricales > famiglia: Cuphophyllaceae",
+      "authority": "(Pers.) Fr. 1836",
+      "currentName": "Cuphophyllus pratensis",
+      "currentAuthority": "(Pers.) Bon 1985"
     },
     {
       "genus": "Hygrophorus",
