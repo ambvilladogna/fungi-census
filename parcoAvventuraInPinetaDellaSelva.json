@@ -1,8 +1,8 @@
 {
   "title": "Parco Avventura in Pineta della Selva",
-  "generatedAt": "2026-12-01T01:16:01.499Z",
-  "totalSpecies": 46,
-  "totalSamples": 67,
+  "generatedAt": "2026-12-01T09:29:08.449Z",
+  "totalSpecies": 50,
+  "totalSamples": 72,
   "species": [
     {
       "genus": "Armillaria",
@@ -76,6 +76,15 @@
       "authority": "(Pers.) P. Kumm. 1871",
       "currentName": "Ampulloclitocybe clavipes",
       "currentAuthority": "(Pers.) Redhead, Lutzoni, Moncalvo & Vilgalys 2002"
+    },
+    {
+      "genus": "Clitocybe",
+      "species": "phaeophthalma",
+      "fullName": "Clitocybe phaeophthalma",
+      "lineage": "regno: Fungi > phylum: Basidiomycota > classe: Agaricomycetes > ordine: Agaricales",
+      "authority": "(Pers.) Kuyper 1981",
+      "currentName": "Singerocybe phaeophthalma",
+      "currentAuthority": "(Pers.) Harmaja 1988"
     },
     {
       "genus": "Clitopilus",
@@ -180,6 +189,13 @@
       "fullName": "Hydnum rufescens",
       "lineage": "regno: Fungi > phylum: Basidiomycota > classe: Agaricomycetes > ordine: Cantharellales > famiglia: Hydnaceae",
       "authority": "Pers. 1800"
+    },
+    {
+      "genus": "Hygrophoropsis",
+      "species": "aurantiaca",
+      "fullName": "Hygrophoropsis aurantiaca",
+      "lineage": "regno: Fungi > phylum: Basidiomycota > classe: Agaricomycetes > ordine: Boletales > famiglia: Hygrophoropsidaceae",
+      "authority": "(Wulfen) Maire ex Martin-Sans 1929"
     },
     {
       "genus": "Hypholoma",
@@ -349,6 +365,22 @@
       "fullName": "Tricholomopsis rutilans",
       "lineage": "regno: Fungi > phylum: Basidiomycota > classe: Agaricomycetes > ordine: Agaricales",
       "authority": "(Schaeff.) Singer 1939"
+    },
+    {
+      "genus": "Xerocomus",
+      "species": "ferrugineus",
+      "fullName": "Xerocomus ferrugineus",
+      "lineage": "regno: Fungi > phylum: Basidiomycota > classe: Agaricomycetes > ordine: Boletales > famiglia: Boletaceae",
+      "authority": "(Schaeff.) Alessio 1985"
+    },
+    {
+      "genus": "Xerocomus",
+      "species": "pruinatus",
+      "fullName": "Xerocomus pruinatus",
+      "lineage": "regno: Fungi > phylum: Basidiomycota > classe: Agaricomycetes > ordine: Boletales > famiglia: Boletaceae",
+      "authority": "(Fr.) Quél. 1888",
+      "currentName": "Xerocomellus pruinatus",
+      "currentAuthority": "(Fr.) Šutara 2008"
     }
   ]
 }

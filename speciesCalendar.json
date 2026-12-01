@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-01T01:16:01.325Z",
+  "generatedAt": "2026-12-01T09:29:08.326Z",
   "totalSpecies": 632,
   "totalSamples": 2454,
   "species": [
@@ -30,7 +30,7 @@
         "collectionDate": "2026-01-26",
         "collector": "Pietro Centenari",
         "locality": "Sent. Alto Serio (Verso i monti Parè e Blum - strada), Fino del Monte",
-        "localityCoordinates": "45.9016, 9.9879",
+        "localityCoordinates": "45.901858, 9.987618",
         "habitat": "Ceppaie e radici marcescenti",
         "determiner": "Pietro Centenari",
         "_tipo": "raccolto"
@@ -250,7 +250,7 @@
         "collectionDate": "2026-02-01",
         "collector": "Pietro Centenari",
         "locality": "Sent. Alto Serio (Verso i monti Parè e Blum - strada), Fino del Monte, Bergamo",
-        "localityCoordinates": "45.903911, 9.987838",
+        "localityCoordinates": "45.901858, 9.987618",
         "habitat": "Ceppaie marcescenti",
         "determiner": "Pietro Centenari",
         "_tipo": "raccolto"
@@ -261,7 +261,7 @@
         "collectionDate": "2026-11-23",
         "collector": "Pietro Centenari",
         "locality": "Zenier, Rovetta",
-        "localityCoordinates": "45.898619, 9.984853",
+        "localityCoordinates": "45.901858, 9.987618",
         "habitat": "Ceppaia di latifoglie",
         "determiner": "Pietro Centenari",
         "_tipo": "raccolto"
@@ -6407,9 +6407,9 @@
       "latestDayOfYear": 335,
       "latestSample": {
         "collectionDate": "2026-11-30",
-        "collector": "Giuseppe Bonicelli",
-        "locality": "Pineta della Selva, Clusone",
-        "localityCoordinates": "45.88196, 9.91806",
+        "collector": "Pierino Bigoni",
+        "locality": "Parco avventura in Pineta, Clusone",
+        "localityCoordinates": "45.880916, 9.919919",
         "habitat": "Bosco misto conifere e latifoglie",
         "determiner": "Pierino Bigoni",
         "_tipo": "raccolto"
@@ -7656,8 +7656,8 @@
       "latestSample": {
         "collectionDate": "2026-11-30",
         "collector": "Giuseppe Bonicelli",
-        "locality": "Pineta della Selva, Clusone",
-        "localityCoordinates": "45.88196, 9.91806",
+        "locality": "Selva d'Agnone, Valgoglio",
+        "localityCoordinates": "45.982797, 9.891481",
         "habitat": "Bosco misto conifere e latifoglie",
         "determiner": "Pierino Bigoni",
         "_tipo": "raccolto"
@@ -14650,7 +14650,7 @@
         "collector": "Pierino Bigoni",
         "locality": "Parco avventura in Pineta, Clusone",
         "localityCoordinates": "45.880916, 9.919919",
-        "habitat": "Pino silvestre",
+        "habitat": "Bosco misto conifere e latifoglie",
         "determiner": "Pierino Bigoni",
         "_tipo": "raccolto"
       }
@@ -14830,7 +14830,7 @@
         "collector": "Pierino Bigoni",
         "locality": "Parco avventura in Pineta, Clusone",
         "localityCoordinates": "45.880916, 9.919919",
-        "habitat": "Pino silvestre",
+        "habitat": "Bosco misto conifere e latifoglie",
         "determiner": "Pierino Bigoni",
         "_tipo": "raccolto"
       }
@@ -15721,9 +15721,9 @@
       "latestDayOfYear": 335,
       "latestSample": {
         "collectionDate": "2026-11-30",
-        "collector": "Giuseppe Bonicelli",
-        "locality": "Pineta della Selva, Clusone",
-        "localityCoordinates": "45.88196, 9.91806",
+        "collector": "Pierino Bigoni",
+        "locality": "Parco avventura in Pineta, Clusone",
+        "localityCoordinates": "45.880916, 9.919919",
         "habitat": "Bosco misto conifere e latifoglie",
         "determiner": "Pierino Bigoni",
         "_tipo": "raccolto"
@@ -16656,7 +16656,7 @@
         "collector": "Pierino Bigoni",
         "locality": "Parco avventura in Pineta, Clusone",
         "localityCoordinates": "45.880916, 9.919919",
-        "habitat": "Pino silvestre",
+        "habitat": "Bosco misto conifere e latifoglie",
         "determiner": "Pierino Bigoni",
         "_tipo": "raccolto"
       }
@@ -18389,9 +18389,9 @@
       "latestDayOfYear": 335,
       "latestSample": {
         "collectionDate": "2026-11-30",
-        "collector": "Giuseppe Bonicelli",
-        "locality": "Pineta della Selva, Clusone",
-        "localityCoordinates": "45.88196, 9.91806",
+        "collector": "Pierino Bigoni",
+        "locality": "Parco avventura in Pineta, Clusone",
+        "localityCoordinates": "45.880916, 9.919919",
         "habitat": "Bosco misto conifere e latifoglie",
         "determiner": "Pierino Bigoni",
         "_tipo": "raccolto"
@@ -20670,8 +20670,8 @@
       "latestSample": {
         "collectionDate": "2026-11-30",
         "collector": "Giuseppe Bonicelli",
-        "locality": "Pineta della Selva, Clusone",
-        "localityCoordinates": "45.88196, 9.91806",
+        "locality": "Selva d'Agnone, Valgoglio",
+        "localityCoordinates": "45.982797, 9.891481",
         "habitat": "Bosco misto conifere e latifoglie",
         "determiner": "Pierino Bigoni",
         "_tipo": "raccolto"
@@ -22984,7 +22984,7 @@
         "collector": "Pierino Bigoni",
         "locality": "Parco avventura in Pineta, Clusone",
         "localityCoordinates": "45.880916, 9.919919",
-        "habitat": "Pino silvestre",
+        "habitat": "Bosco misto conifere e latifoglie",
         "determiner": "Pierino Bigoni",
         "_tipo": "raccolto"
       }
@@ -25066,7 +25066,7 @@
         "collector": "Pierino Bigoni",
         "locality": "Parco avventura in Pineta, Clusone",
         "localityCoordinates": "45.880916, 9.919919",
-        "habitat": "Pino silvestre",
+        "habitat": "Bosco misto conifere e latifoglie",
         "determiner": "Pierino Bigoni",
         "_tipo": "raccolto"
       }
@@ -25287,9 +25287,9 @@
       "latestDayOfYear": 335,
       "latestSample": {
         "collectionDate": "2026-11-30",
-        "collector": "Giuseppe Bonicelli",
-        "locality": "Pineta della Selva, Clusone",
-        "localityCoordinates": "45.88196, 9.91806",
+        "collector": "Pierino Bigoni",
+        "locality": "Parco avventura in Pineta, Clusone",
+        "localityCoordinates": "45.880916, 9.919919",
         "habitat": "Bosco misto conifere e latifoglie",
         "determiner": "Pierino Bigoni",
         "_tipo": "raccolto"
@@ -25779,7 +25779,7 @@
         "collector": "Pierino Bigoni",
         "locality": "Parco avventura in Pineta, Clusone",
         "localityCoordinates": "45.880916, 9.919919",
-        "habitat": "Pino silvestre",
+        "habitat": "Bosco misto conifere e latifoglie",
         "determiner": "Pierino Bigoni",
         "_tipo": "raccolto"
       }
@@ -26401,7 +26401,7 @@
         "collector": "Pierino Bigoni",
         "locality": "Parco avventura in Pineta, Clusone",
         "localityCoordinates": "45.880916, 9.919919",
-        "habitat": "Pino silvestre",
+        "habitat": "Bosco misto conifere e latifoglie",
         "determiner": "Pierino Bigoni",
         "_tipo": "raccolto"
       }
@@ -27774,7 +27774,7 @@
         "collector": "Pierino Bigoni",
         "locality": "Parco avventura in Pineta, Clusone",
         "localityCoordinates": "45.880916, 9.919919",
-        "habitat": "Pino silvestre",
+        "habitat": "Bosco misto conifere e latifoglie",
         "determiner": "Pierino Bigoni",
         "_tipo": "raccolto"
       },
@@ -27785,7 +27785,7 @@
         "collector": "Pierino Bigoni",
         "locality": "Parco avventura in Pineta, Clusone",
         "localityCoordinates": "45.880916, 9.919919",
-        "habitat": "Pino silvestre",
+        "habitat": "Bosco misto conifere e latifoglie",
         "determiner": "Pierino Bigoni",
         "_tipo": "raccolto"
       }
@@ -27818,7 +27818,7 @@
         "collector": "Pierino Bigoni",
         "locality": "Parco avventura in Pineta, Clusone",
         "localityCoordinates": "45.880916, 9.919919",
-        "habitat": "Pino silvestre",
+        "habitat": "Bosco misto conifere e latifoglie",
         "determiner": "Pierino Bigoni",
         "_tipo": "raccolto"
       },
@@ -27829,7 +27829,7 @@
         "collector": "Pierino Bigoni",
         "locality": "Parco avventura in Pineta, Clusone",
         "localityCoordinates": "45.880916, 9.919919",
-        "habitat": "Pino silvestre",
+        "habitat": "Bosco misto conifere e latifoglie",
         "determiner": "Pierino Bigoni",
         "_tipo": "raccolto"
       }
@@ -27908,7 +27908,7 @@
         "collector": "Pierino Bigoni",
         "locality": "Parco avventura in Pineta, Clusone",
         "localityCoordinates": "45.880916, 9.919919",
-        "habitat": "Pino silvestre",
+        "habitat": "Bosco misto conifere e latifoglie",
         "determiner": "Pierino Bigoni",
         "_tipo": "raccolto"
       },
@@ -27919,7 +27919,7 @@
         "collector": "Pierino Bigoni",
         "locality": "Parco avventura in Pineta, Clusone",
         "localityCoordinates": "45.880916, 9.919919",
-        "habitat": "Pino silvestre",
+        "habitat": "Bosco misto conifere e latifoglie",
         "determiner": "Pierino Bigoni",
         "_tipo": "raccolto"
       }
@@ -27951,7 +27951,7 @@
         "collectionDate": "2026-11-30",
         "collector": "Simone Oprandi",
         "locality": "Strada per il monte Blum",
-        "localityCoordinates": "",
+        "localityCoordinates": "45.901858, 9.987618",
         "habitat": "Bosco misto",
         "determiner": "Pierino Bigoni",
         "_tipo": "raccolto"
@@ -27962,7 +27962,7 @@
         "collectionDate": "2026-11-30",
         "collector": "Simone Oprandi",
         "locality": "Strada per il monte Blum",
-        "localityCoordinates": "",
+        "localityCoordinates": "45.901858, 9.987618",
         "habitat": "Bosco misto",
         "determiner": "Pierino Bigoni",
         "_tipo": "raccolto"

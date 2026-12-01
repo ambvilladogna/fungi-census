@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-01T01:16:01.612Z",
+  "generatedAt": "2026-12-01T09:29:08.538Z",
   "corpus": [
     {
       "type": "genus",
@@ -75,7 +75,9 @@
       "value": "Clitocybe",
       "matchSpecies": [
         "Ampulloclitocybe clavipes",
-        "Clitocybe clavipes"
+        "Clitocybe clavipes",
+        "Clitocybe phaeophthalma",
+        "Singerocybe phaeophthalma"
       ]
     },
     {
@@ -190,6 +192,13 @@
       "value": "Hydnum",
       "matchSpecies": [
         "Hydnum rufescens"
+      ]
+    },
+    {
+      "type": "genus",
+      "value": "Hygrophoropsis",
+      "matchSpecies": [
+        "Hygrophoropsis aurantiaca"
       ]
     },
     {
@@ -316,6 +325,14 @@
     },
     {
       "type": "genus",
+      "value": "Singerocybe",
+      "matchSpecies": [
+        "Clitocybe phaeophthalma",
+        "Singerocybe phaeophthalma"
+      ]
+    },
+    {
+      "type": "genus",
       "value": "Suillus",
       "matchSpecies": [
         "Boletinus cavipes",
@@ -342,6 +359,23 @@
       "matchSpecies": [
         "Tricholomopsis decora",
         "Tricholomopsis rutilans"
+      ]
+    },
+    {
+      "type": "genus",
+      "value": "Xerocomellus",
+      "matchSpecies": [
+        "Xerocomellus pruinatus",
+        "Xerocomus pruinatus"
+      ]
+    },
+    {
+      "type": "genus",
+      "value": "Xerocomus",
+      "matchSpecies": [
+        "Xerocomellus pruinatus",
+        "Xerocomus ferrugineus",
+        "Xerocomus pruinatus"
       ]
     },
     {
@@ -427,6 +461,14 @@
       "matchSpecies": [
         "Ampulloclitocybe clavipes",
         "Clitocybe clavipes"
+      ]
+    },
+    {
+      "type": "species",
+      "value": "Clitocybe phaeophthalma",
+      "matchSpecies": [
+        "Clitocybe phaeophthalma",
+        "Singerocybe phaeophthalma"
       ]
     },
     {
@@ -553,6 +595,13 @@
       "value": "Hydnum rufescens",
       "matchSpecies": [
         "Hydnum rufescens"
+      ]
+    },
+    {
+      "type": "species",
+      "value": "Hygrophoropsis aurantiaca",
+      "matchSpecies": [
+        "Hygrophoropsis aurantiaca"
       ]
     },
     {
@@ -719,6 +768,14 @@
     },
     {
       "type": "species",
+      "value": "Singerocybe phaeophthalma",
+      "matchSpecies": [
+        "Clitocybe phaeophthalma",
+        "Singerocybe phaeophthalma"
+      ]
+    },
+    {
+      "type": "species",
       "value": "Suillus cavipes",
       "matchSpecies": [
         "Boletinus cavipes",
@@ -754,6 +811,29 @@
       ]
     },
     {
+      "type": "species",
+      "value": "Xerocomellus pruinatus",
+      "matchSpecies": [
+        "Xerocomellus pruinatus",
+        "Xerocomus pruinatus"
+      ]
+    },
+    {
+      "type": "species",
+      "value": "Xerocomus ferrugineus",
+      "matchSpecies": [
+        "Xerocomus ferrugineus"
+      ]
+    },
+    {
+      "type": "species",
+      "value": "Xerocomus pruinatus",
+      "matchSpecies": [
+        "Xerocomellus pruinatus",
+        "Xerocomus pruinatus"
+      ]
+    },
+    {
       "type": "famiglia",
       "value": "Agaricaceae",
       "matchSpecies": [
@@ -766,7 +846,10 @@
       "value": "Boletaceae",
       "matchSpecies": [
         "Boletus erythropus",
-        "Neoboletus erythropus"
+        "Neoboletus erythropus",
+        "Xerocomellus pruinatus",
+        "Xerocomus ferrugineus",
+        "Xerocomus pruinatus"
       ]
     },
     {
@@ -838,6 +921,13 @@
       "matchSpecies": [
         "Ampulloclitocybe clavipes",
         "Clitocybe clavipes"
+      ]
+    },
+    {
+      "type": "famiglia",
+      "value": "Hygrophoropsidaceae",
+      "matchSpecies": [
+        "Hygrophoropsis aurantiaca"
       ]
     },
     {
@@ -973,6 +1063,7 @@
         "Baeospora myosura",
         "Chlorophyllum rhacodes",
         "Clitocybe clavipes",
+        "Clitocybe phaeophthalma",
         "Clitopilus prunulus",
         "Collybia butyracea",
         "Coprinopsis lagopus",
@@ -998,6 +1089,7 @@
         "Pluteus cervinus",
         "Psathyrella corrugis",
         "Rhodocollybia butyracea",
+        "Singerocybe phaeophthalma",
         "Tephrocybe rancida",
         "Tricholoma portentosum",
         "Tricholomopsis decora",
@@ -1018,8 +1110,12 @@
         "Boletinus cavipes",
         "Boletus erythropus",
         "Chroogomphus rutilus",
+        "Hygrophoropsis aurantiaca",
         "Neoboletus erythropus",
-        "Suillus cavipes"
+        "Suillus cavipes",
+        "Xerocomellus pruinatus",
+        "Xerocomus ferrugineus",
+        "Xerocomus pruinatus"
       ]
     },
     {
@@ -1082,6 +1178,7 @@
         "Clavulina coralloides",
         "Clavulina cristata",
         "Clitocybe clavipes",
+        "Clitocybe phaeophthalma",
         "Clitopilus prunulus",
         "Collybia butyracea",
         "Coprinopsis lagopus",
@@ -1098,6 +1195,7 @@
         "Gymnopilus penetrans",
         "Hebeloma crustuliniforme",
         "Hydnum rufescens",
+        "Hygrophoropsis aurantiaca",
         "Hypholoma capnoides",
         "Hypholoma fasciculare",
         "Laccaria affinis",
@@ -1119,11 +1217,15 @@
         "Russula amara",
         "Russula caerulea",
         "Russula integra",
+        "Singerocybe phaeophthalma",
         "Suillus cavipes",
         "Tephrocybe rancida",
         "Tricholoma portentosum",
         "Tricholomopsis decora",
-        "Tricholomopsis rutilans"
+        "Tricholomopsis rutilans",
+        "Xerocomellus pruinatus",
+        "Xerocomus ferrugineus",
+        "Xerocomus pruinatus"
       ]
     },
     {
@@ -1162,6 +1264,7 @@
         "Clavulina coralloides",
         "Clavulina cristata",
         "Clitocybe clavipes",
+        "Clitocybe phaeophthalma",
         "Clitopilus prunulus",
         "Collybia butyracea",
         "Coprinopsis lagopus",
@@ -1179,6 +1282,7 @@
         "Gymnopilus penetrans",
         "Hebeloma crustuliniforme",
         "Hydnum rufescens",
+        "Hygrophoropsis aurantiaca",
         "Hypholoma capnoides",
         "Hypholoma fasciculare",
         "Laccaria affinis",
@@ -1200,11 +1304,15 @@
         "Russula amara",
         "Russula caerulea",
         "Russula integra",
+        "Singerocybe phaeophthalma",
         "Suillus cavipes",
         "Tephrocybe rancida",
         "Tricholoma portentosum",
         "Tricholomopsis decora",
-        "Tricholomopsis rutilans"
+        "Tricholomopsis rutilans",
+        "Xerocomellus pruinatus",
+        "Xerocomus ferrugineus",
+        "Xerocomus pruinatus"
       ]
     },
     {
@@ -1222,6 +1330,7 @@
         "Clavulina coralloides",
         "Clavulina cristata",
         "Clitocybe clavipes",
+        "Clitocybe phaeophthalma",
         "Clitopilus prunulus",
         "Collybia butyracea",
         "Coprinopsis lagopus",
@@ -1239,6 +1348,7 @@
         "Gymnopilus penetrans",
         "Hebeloma crustuliniforme",
         "Hydnum rufescens",
+        "Hygrophoropsis aurantiaca",
         "Hypholoma capnoides",
         "Hypholoma fasciculare",
         "Laccaria affinis",
@@ -1260,11 +1370,15 @@
         "Russula amara",
         "Russula caerulea",
         "Russula integra",
+        "Singerocybe phaeophthalma",
         "Suillus cavipes",
         "Tephrocybe rancida",
         "Tricholoma portentosum",
         "Tricholomopsis decora",
-        "Tricholomopsis rutilans"
+        "Tricholomopsis rutilans",
+        "Xerocomellus pruinatus",
+        "Xerocomus ferrugineus",
+        "Xerocomus pruinatus"
       ]
     },
     {

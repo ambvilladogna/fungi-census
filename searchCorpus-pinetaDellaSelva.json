@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-01T01:16:01.619Z",
+  "generatedAt": "2026-12-01T09:29:08.543Z",
   "corpus": [
     {
       "type": "genus",
@@ -209,11 +209,9 @@
         "Collybia erythropus",
         "Collybia fusipes",
         "Collybia nuda",
-        "Collybia sordida",
         "Gymnopus erythropus",
         "Gymnopus fusipes",
         "Lepista nuda",
-        "Lepista sordida",
         "Rhodocollybia butyracea",
         "Rhodocollybia prolixa"
       ]
@@ -612,11 +610,9 @@
       "value": "Lepista",
       "matchSpecies": [
         "Collybia nuda",
-        "Collybia sordida",
         "Lepista glaucocana",
         "Lepista inversa",
         "Lepista nuda",
-        "Lepista sordida",
         "Paralepista flaccida"
       ]
     },
@@ -1469,14 +1465,6 @@
     },
     {
       "type": "species",
-      "value": "Collybia sordida",
-      "matchSpecies": [
-        "Collybia sordida",
-        "Lepista sordida"
-      ]
-    },
-    {
-      "type": "species",
       "value": "Coprinellus disseminatus",
       "matchSpecies": [
         "Coprinellus disseminatus",
@@ -2165,14 +2153,6 @@
       "matchSpecies": [
         "Collybia nuda",
         "Lepista nuda"
-      ]
-    },
-    {
-      "type": "species",
-      "value": "Lepista sordida",
-      "matchSpecies": [
-        "Collybia sordida",
-        "Lepista sordida"
       ]
     },
     {
@@ -3030,9 +3010,7 @@
       "matchSpecies": [
         "Clitocybe nebularis",
         "Collybia nuda",
-        "Collybia sordida",
-        "Lepista nuda",
-        "Lepista sordida"
+        "Lepista nuda"
       ]
     },
     {
@@ -3543,7 +3521,6 @@
         "Collybia erythropus",
         "Collybia fusipes",
         "Collybia nuda",
-        "Collybia sordida",
         "Coprinellus disseminatus",
         "Coprinellus micaceus",
         "Coprinopsis lagopus",
@@ -3607,7 +3584,6 @@
         "Lepista glaucocana",
         "Lepista inversa",
         "Lepista nuda",
-        "Lepista sordida",
         "Leucoagaricus bresadolae",
         "Leucocybe connata",
         "Lycoperdon echinatum",
@@ -3905,7 +3881,6 @@
         "Collybia erythropus",
         "Collybia fusipes",
         "Collybia nuda",
-        "Collybia sordida",
         "Coprinellus disseminatus",
         "Coprinellus micaceus",
         "Coprinopsis lagopus",
@@ -3992,7 +3967,6 @@
         "Lepista glaucocana",
         "Lepista inversa",
         "Lepista nuda",
-        "Lepista sordida",
         "Leucoagaricus bresadolae",
         "Leucocybe connata",
         "Lycoperdon echinatum",
@@ -4224,7 +4198,6 @@
         "Collybia erythropus",
         "Collybia fusipes",
         "Collybia nuda",
-        "Collybia sordida",
         "Coprinellus disseminatus",
         "Coprinellus micaceus",
         "Coprinopsis lagopus",
@@ -4312,7 +4285,6 @@
         "Lepista glaucocana",
         "Lepista inversa",
         "Lepista nuda",
-        "Lepista sordida",
         "Leucoagaricus bresadolae",
         "Leucocybe connata",
         "Lycoperdon echinatum",
@@ -4489,7 +4461,6 @@
         "Collybia erythropus",
         "Collybia fusipes",
         "Collybia nuda",
-        "Collybia sordida",
         "Coprinellus disseminatus",
         "Coprinellus micaceus",
         "Coprinopsis lagopus",
@@ -4582,7 +4553,6 @@
         "Lepista glaucocana",
         "Lepista inversa",
         "Lepista nuda",
-        "Lepista sordida",
         "Leucoagaricus bresadolae",
         "Leucocybe connata",
         "Lycoperdon echinatum",

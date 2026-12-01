@@ -1,8 +1,8 @@
 {
   "title": "Pineta della Selva",
-  "generatedAt": "2026-12-01T01:16:01.558Z",
-  "totalSpecies": 211,
-  "totalSamples": 401,
+  "generatedAt": "2026-12-01T09:29:08.498Z",
+  "totalSpecies": 210,
+  "totalSamples": 399,
   "species": [
     {
       "genus": "Agaricus",
@@ -954,15 +954,6 @@
       "authority": "(Bull.) Cooke 1871",
       "currentName": "Collybia nuda",
       "currentAuthority": "(Bull.) Z.M. He & Zhu L. Yang 2023"
-    },
-    {
-      "genus": "Lepista",
-      "species": "sordida",
-      "fullName": "Lepista sordida",
-      "lineage": "regno: Fungi > phylum: Basidiomycota > classe: Agaricomycetes > ordine: Agaricales > famiglia: Clitocybaceae",
-      "authority": "(Schumach.) Singer 1951",
-      "currentName": "Collybia sordida",
-      "currentAuthority": "(Schumach.) Z.M. He & Zhu L. Yang 2023"
     },
     {
       "genus": "Leucoagaricus",
