@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-11-29T17:05:50.962Z",
-  "totalSpecies": 627,
-  "totalSamples": 2196,
+  "generatedAt": "2026-12-01T01:16:01.248Z",
+  "totalSpecies": 632,
+  "totalSamples": 2231,
   "species": [
     {
       "genus": "Abortiporus",
@@ -1112,6 +1112,13 @@
     },
     {
       "genus": "Cortinarius",
+      "species": "armeniacus",
+      "fullName": "Cortinarius armeniacus",
+      "lineage": "regno: Fungi > phylum: Basidiomycota > classe: Agaricomycetes > ordine: Agaricales > famiglia: Cortinariaceae",
+      "authority": "(Schaeff.) Zaw. 1835"
+    },
+    {
+      "genus": "Cortinarius",
       "species": "atrovirens",
       "fullName": "Cortinarius atrovirens",
       "lineage": "regno: Fungi > phylum: Basidiomycota > classe: Agaricomycetes > ordine: Agaricales > famiglia: Cortinariaceae",
@@ -1498,6 +1505,13 @@
       "fullName": "Cystoderma amianthinum",
       "lineage": "regno: Fungi > phylum: Basidiomycota > classe: Agaricomycetes > ordine: Agaricales > famiglia: Squamanitaceae",
       "authority": "(Scop.) Fayod 1889"
+    },
+    {
+      "genus": "Cystoderma",
+      "species": "amianthinum f. rugosoreticulatum",
+      "fullName": "Cystoderma amianthinum f. rugosoreticulatum",
+      "lineage": "regno: Fungi > phylum: Basidiomycota > classe: Agaricomycetes > ordine: Agaricales > famiglia: Squamanitaceae",
+      "authority": "(F. Lorinser) A.H. Sm. & Singer 1945"
     },
     {
       "genus": "Cystoderma",
@@ -2407,6 +2421,15 @@
     },
     {
       "genus": "Lactarius",
+      "species": "bertillonii",
+      "fullName": "Lactarius bertillonii",
+      "lineage": "regno: Fungi > phylum: Basidiomycota > classe: Agaricomycetes > ordine: Russulales > famiglia: Russulaceae",
+      "authority": "(Neuhoff ex Z. Schaef.) Bon 1980",
+      "currentName": "Lactifluus bertillonii",
+      "currentAuthority": "(Neuhoff ex Z. Schaef.) Verbeken 2012"
+    },
+    {
+      "genus": "Lactarius",
       "species": "blennius",
       "fullName": "Lactarius blennius",
       "lineage": "regno: Fungi > phylum: Basidiomycota > classe: Agaricomycetes > ordine: Russulales > famiglia: Russulaceae",
@@ -3048,6 +3071,13 @@
       "fullName": "Melanoleuca subalpina",
       "lineage": "regno: Fungi > phylum: Basidiomycota > classe: Agaricomycetes > ordine: Agaricales > famiglia: Melanoleucaceae",
       "authority": "(Britzelm.) Bresinsky & Stangl 1976"
+    },
+    {
+      "genus": "Merulius",
+      "species": "tremellosus",
+      "fullName": "Merulius tremellosus",
+      "lineage": "regno: Fungi > phylum: Basidiomycota > classe: Agaricomycetes > ordine: Polyporales > famiglia: Meruliaceae",
+      "authority": "Fr. 1821"
     },
     {
       "genus": "Micromphale",
@@ -4645,6 +4675,13 @@
       "authority": "(Pers.) Kreisel 1962",
       "currentName": "Lycoperdon pratense",
       "currentAuthority": "Pers. 1794"
+    },
+    {
+      "genus": "Volvariella",
+      "species": "caesiotincta",
+      "fullName": "Volvariella caesiotincta",
+      "lineage": "regno: Fungi > phylum: Basidiomycota > classe: Agaricomycetes > ordine: Agaricales > famiglia: Volvariellaceae",
+      "authority": "P.D. Orton 1974"
     },
     {
       "genus": "Volvariella",

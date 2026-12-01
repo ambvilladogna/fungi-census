@@ -6,6 +6,14 @@
   "autoreCorrente": "(Scop.) Cooke 1884",
   "campioniRaccolti": [
     {
+      "collectionDate": "2026-11-30",
+      "collector": "Pierino Bigoni",
+      "locality": "Parco avventura in Pineta, Clusone",
+      "localityCoordinates": "45.880916, 9.919919",
+      "habitat": "Pino silvestre",
+      "determiner": "Pierino Bigoni"
+    },
+    {
       "collectionDate": "2026-11-23",
       "collector": "Fabio Locatelli",
       "locality": "Busgarina, Clusone",
@@ -130,7 +138,7 @@
         "ott": 3
       },
       {
-        "nov": 3
+        "nov": 4
       },
       {
         "dic": 1
@@ -138,8 +146,8 @@
     ]
   },
   "statistiche": {
-    "totaleCampioni": 11,
-    "campioniRaccolti": 11,
+    "totaleCampioni": 12,
+    "campioniRaccolti": 12,
     "campioniExsiccata": 0
   }
 }

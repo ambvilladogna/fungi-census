@@ -1,8 +1,8 @@
 {
   "title": "Pineta della Selva",
-  "generatedAt": "2026-11-27T01:15:24.136Z",
-  "totalSpecies": 199,
-  "totalSamples": 369,
+  "generatedAt": "2026-12-01T01:16:01.558Z",
+  "totalSpecies": 211,
+  "totalSamples": 401,
   "species": [
     {
       "genus": "Agaricus",
@@ -400,6 +400,13 @@
     },
     {
       "genus": "Cortinarius",
+      "species": "armeniacus",
+      "fullName": "Cortinarius armeniacus",
+      "lineage": "regno: Fungi > phylum: Basidiomycota > classe: Agaricomycetes > ordine: Agaricales > famiglia: Cortinariaceae",
+      "authority": "(Schaeff.) Zaw. 1835"
+    },
+    {
+      "genus": "Cortinarius",
       "species": "orellanoides",
       "fullName": "Cortinarius orellanoides",
       "lineage": "regno: Fungi > phylum: Basidiomycota > classe: Agaricomycetes > ordine: Agaricales > famiglia: Cortinariaceae",
@@ -482,6 +489,20 @@
       "fullName": "Crucibulum laeve",
       "lineage": "regno: Fungi > phylum: Basidiomycota > classe: Agaricomycetes > ordine: Agaricales",
       "authority": "(Huds.) Kambly 1936"
+    },
+    {
+      "genus": "Cyathus",
+      "species": "striatus",
+      "fullName": "Cyathus striatus",
+      "lineage": "regno: Fungi > phylum: Basidiomycota > classe: Agaricomycetes > ordine: Agaricales",
+      "authority": "Willd. 1787"
+    },
+    {
+      "genus": "Cystoderma",
+      "species": "amianthinum f. rugosoreticulatum",
+      "fullName": "Cystoderma amianthinum f. rugosoreticulatum",
+      "lineage": "regno: Fungi > phylum: Basidiomycota > classe: Agaricomycetes > ordine: Agaricales > famiglia: Squamanitaceae",
+      "authority": "(F. Lorinser) A.H. Sm. & Singer 1945"
     },
     {
       "genus": "Cystoderma",
@@ -584,6 +605,13 @@
       "authority": "(Pers.) Gray 1821"
     },
     {
+      "genus": "Gymnopilus",
+      "species": "penetrans",
+      "fullName": "Gymnopilus penetrans",
+      "lineage": "regno: Fungi > phylum: Basidiomycota > classe: Agaricomycetes > ordine: Agaricales > famiglia: Galerinaceae",
+      "authority": "(Fr.) Murrill 1912"
+    },
+    {
       "genus": "Gymnopus",
       "species": "fusipes",
       "fullName": "Gymnopus fusipes",
@@ -670,6 +698,13 @@
       "fullName": "Hygrocybe conica",
       "lineage": "regno: Fungi > phylum: Basidiomycota > classe: Agaricomycetes > ordine: Agaricales > famiglia: Hygrocybaceae",
       "authority": "(Schaeff.) P. Kumm. 1871"
+    },
+    {
+      "genus": "Hygrophoropsis",
+      "species": "aurantiaca",
+      "fullName": "Hygrophoropsis aurantiaca",
+      "lineage": "regno: Fungi > phylum: Basidiomycota > classe: Agaricomycetes > ordine: Boletales > famiglia: Hygrophoropsidaceae",
+      "authority": "(Wulfen) Maire ex Martin-Sans 1929"
     },
     {
       "genus": "Hygrophorus",
@@ -807,10 +842,26 @@
     },
     {
       "genus": "Lactarius",
+      "species": "aurantiacus",
+      "fullName": "Lactarius aurantiacus",
+      "lineage": "regno: Fungi > phylum: Basidiomycota > classe: Agaricomycetes > ordine: Russulales > famiglia: Russulaceae",
+      "authority": "(Pers.) Gray 1821"
+    },
+    {
+      "genus": "Lactarius",
       "species": "azonites",
       "fullName": "Lactarius azonites",
       "lineage": "regno: Fungi > phylum: Basidiomycota > classe: Agaricomycetes > ordine: Russulales > famiglia: Russulaceae",
       "authority": "(Bull.) Fr. 1838"
+    },
+    {
+      "genus": "Lactarius",
+      "species": "bertillonii",
+      "fullName": "Lactarius bertillonii",
+      "lineage": "regno: Fungi > phylum: Basidiomycota > classe: Agaricomycetes > ordine: Russulales > famiglia: Russulaceae",
+      "authority": "(Neuhoff ex Z. Schaef.) Bon 1980",
+      "currentName": "Lactifluus bertillonii",
+      "currentAuthority": "(Neuhoff ex Z. Schaef.) Verbeken 2012"
     },
     {
       "genus": "Lactarius",
@@ -903,6 +954,15 @@
       "authority": "(Bull.) Cooke 1871",
       "currentName": "Collybia nuda",
       "currentAuthority": "(Bull.) Z.M. He & Zhu L. Yang 2023"
+    },
+    {
+      "genus": "Lepista",
+      "species": "sordida",
+      "fullName": "Lepista sordida",
+      "lineage": "regno: Fungi > phylum: Basidiomycota > classe: Agaricomycetes > ordine: Agaricales > famiglia: Clitocybaceae",
+      "authority": "(Schumach.) Singer 1951",
+      "currentName": "Collybia sordida",
+      "currentAuthority": "(Schumach.) Z.M. He & Zhu L. Yang 2023"
     },
     {
       "genus": "Leucoagaricus",
@@ -1006,6 +1066,13 @@
       "fullName": "Melanoleuca subalpina",
       "lineage": "regno: Fungi > phylum: Basidiomycota > classe: Agaricomycetes > ordine: Agaricales > famiglia: Melanoleucaceae",
       "authority": "(Britzelm.) Bresinsky & Stangl 1976"
+    },
+    {
+      "genus": "Merulius",
+      "species": "tremellosus",
+      "fullName": "Merulius tremellosus",
+      "lineage": "regno: Fungi > phylum: Basidiomycota > classe: Agaricomycetes > ordine: Polyporales > famiglia: Meruliaceae",
+      "authority": "Fr. 1821"
     },
     {
       "genus": "Mycena",
@@ -1195,6 +1262,13 @@
       "authority": "(Peck) A.H. Sm. 1941",
       "currentName": "Britzelmayria multipedata",
       "currentAuthority": "(Peck) D. Wächt. & A. Melzer 2020"
+    },
+    {
+      "genus": "Pseudohydnum",
+      "species": "gelatinosum",
+      "fullName": "Pseudohydnum gelatinosum",
+      "lineage": "regno: Fungi > phylum: Basidiomycota > classe: Agaricomycetes > ordine: Auriculariales > famiglia: Exidiaceae",
+      "authority": "(Scop.) P. Karst. 1868"
     },
     {
       "genus": "Pseudohydnum",
@@ -1401,6 +1475,13 @@
       "authority": "(L.) Roussel 1796"
     },
     {
+      "genus": "Tephrocybe",
+      "species": "rancida",
+      "fullName": "Tephrocybe rancida",
+      "lineage": "regno: Fungi > phylum: Basidiomycota > classe: Agaricomycetes > ordine: Agaricales > famiglia: Lyophyllaceae",
+      "authority": "(Fr.) Donk 1962"
+    },
+    {
       "genus": "Trametes",
       "species": "versicolor",
       "fullName": "Trametes versicolor",
@@ -1508,6 +1589,15 @@
       "fullName": "Xerocomus ferrugineus",
       "lineage": "regno: Fungi > phylum: Basidiomycota > classe: Agaricomycetes > ordine: Boletales > famiglia: Boletaceae",
       "authority": "(Schaeff.) Alessio 1985"
+    },
+    {
+      "genus": "Xerocomus",
+      "species": "pruinatus",
+      "fullName": "Xerocomus pruinatus",
+      "lineage": "regno: Fungi > phylum: Basidiomycota > classe: Agaricomycetes > ordine: Boletales > famiglia: Boletaceae",
+      "authority": "(Fr.) Quél. 1888",
+      "currentName": "Xerocomellus pruinatus",
+      "currentAuthority": "(Fr.) Šutara 2008"
     }
   ]
 }

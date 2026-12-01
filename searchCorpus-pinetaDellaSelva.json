@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-27T01:15:24.175Z",
+  "generatedAt": "2026-12-01T01:16:01.619Z",
   "corpus": [
     {
       "type": "genus",
@@ -209,9 +209,11 @@
         "Collybia erythropus",
         "Collybia fusipes",
         "Collybia nuda",
+        "Collybia sordida",
         "Gymnopus erythropus",
         "Gymnopus fusipes",
         "Lepista nuda",
+        "Lepista sordida",
         "Rhodocollybia butyracea",
         "Rhodocollybia prolixa"
       ]
@@ -253,6 +255,7 @@
       "matchSpecies": [
         "Calonarius saporatus",
         "Cortinarius anomalus",
+        "Cortinarius armeniacus",
         "Cortinarius orellanoides",
         "Cortinarius orellanoides var. speciosissimus",
         "Cortinarius orellanus",
@@ -298,8 +301,16 @@
     },
     {
       "type": "genus",
+      "value": "Cyathus",
+      "matchSpecies": [
+        "Cyathus striatus"
+      ]
+    },
+    {
+      "type": "genus",
       "value": "Cystoderma",
       "matchSpecies": [
+        "Cystoderma amianthinum f. rugosoreticulatum",
         "Cystoderma granulosum",
         "Cystodermella granulosa"
       ]
@@ -403,6 +414,13 @@
     },
     {
       "type": "genus",
+      "value": "Gymnopilus",
+      "matchSpecies": [
+        "Gymnopilus penetrans"
+      ]
+    },
+    {
+      "type": "genus",
       "value": "Gymnopus",
       "matchSpecies": [
         "Collybia erythropus",
@@ -467,6 +485,13 @@
       "matchSpecies": [
         "Cortinarius renidens",
         "Hygronarius renidens"
+      ]
+    },
+    {
+      "type": "genus",
+      "value": "Hygrophoropsis",
+      "matchSpecies": [
+        "Hygrophoropsis aurantiaca"
       ]
     },
     {
@@ -552,12 +577,23 @@
       "type": "genus",
       "value": "Lactarius",
       "matchSpecies": [
+        "Lactarius aurantiacus",
         "Lactarius azonites",
+        "Lactarius bertillonii",
         "Lactarius blennius",
         "Lactarius deliciosus",
         "Lactarius deterrimus",
         "Lactarius salmonicolor",
-        "Lactarius scrobiculatus"
+        "Lactarius scrobiculatus",
+        "Lactifluus bertillonii"
+      ]
+    },
+    {
+      "type": "genus",
+      "value": "Lactifluus",
+      "matchSpecies": [
+        "Lactarius bertillonii",
+        "Lactifluus bertillonii"
       ]
     },
     {
@@ -576,9 +612,11 @@
       "value": "Lepista",
       "matchSpecies": [
         "Collybia nuda",
+        "Collybia sordida",
         "Lepista glaucocana",
         "Lepista inversa",
         "Lepista nuda",
+        "Lepista sordida",
         "Paralepista flaccida"
       ]
     },
@@ -656,6 +694,13 @@
       "value": "Melanoleuca",
       "matchSpecies": [
         "Melanoleuca subalpina"
+      ]
+    },
+    {
+      "type": "genus",
+      "value": "Merulius",
+      "matchSpecies": [
+        "Merulius tremellosus"
       ]
     },
     {
@@ -820,6 +865,7 @@
       "type": "genus",
       "value": "Pseudohydnum",
       "matchSpecies": [
+        "Pseudohydnum gelatinosum",
         "Pseudohydnum gelatinosum f. fuscum"
       ]
     },
@@ -939,6 +985,13 @@
     },
     {
       "type": "genus",
+      "value": "Tephrocybe",
+      "matchSpecies": [
+        "Tephrocybe rancida"
+      ]
+    },
+    {
+      "type": "genus",
       "value": "Trametes",
       "matchSpecies": [
         "Pycnoporus cinnabarinus",
@@ -985,12 +1038,22 @@
     },
     {
       "type": "genus",
+      "value": "Xerocomellus",
+      "matchSpecies": [
+        "Xerocomellus pruinatus",
+        "Xerocomus pruinatus"
+      ]
+    },
+    {
+      "type": "genus",
       "value": "Xerocomus",
       "matchSpecies": [
         "Imleria badia",
+        "Xerocomellus pruinatus",
         "Xerocomus armeniacus",
         "Xerocomus badius",
-        "Xerocomus ferrugineus"
+        "Xerocomus ferrugineus",
+        "Xerocomus pruinatus"
       ]
     },
     {
@@ -1406,6 +1469,14 @@
     },
     {
       "type": "species",
+      "value": "Collybia sordida",
+      "matchSpecies": [
+        "Collybia sordida",
+        "Lepista sordida"
+      ]
+    },
+    {
+      "type": "species",
       "value": "Coprinellus disseminatus",
       "matchSpecies": [
         "Coprinellus disseminatus",
@@ -1464,6 +1535,13 @@
       "value": "Cortinarius anomalus",
       "matchSpecies": [
         "Cortinarius anomalus"
+      ]
+    },
+    {
+      "type": "species",
+      "value": "Cortinarius armeniacus",
+      "matchSpecies": [
+        "Cortinarius armeniacus"
       ]
     },
     {
@@ -1564,6 +1642,20 @@
       "matchSpecies": [
         "Cyanosporus caesius",
         "Postia caesia"
+      ]
+    },
+    {
+      "type": "species",
+      "value": "Cyathus striatus",
+      "matchSpecies": [
+        "Cyathus striatus"
+      ]
+    },
+    {
+      "type": "species",
+      "value": "Cystoderma amianthinum f. rugosoreticulatum",
+      "matchSpecies": [
+        "Cystoderma amianthinum f. rugosoreticulatum"
       ]
     },
     {
@@ -1691,6 +1783,13 @@
     },
     {
       "type": "species",
+      "value": "Gymnopilus penetrans",
+      "matchSpecies": [
+        "Gymnopilus penetrans"
+      ]
+    },
+    {
+      "type": "species",
       "value": "Gymnopus erythropus",
       "matchSpecies": [
         "Collybia erythropus",
@@ -1791,6 +1890,13 @@
       "matchSpecies": [
         "Cortinarius renidens",
         "Hygronarius renidens"
+      ]
+    },
+    {
+      "type": "species",
+      "value": "Hygrophoropsis aurantiaca",
+      "matchSpecies": [
+        "Hygrophoropsis aurantiaca"
       ]
     },
     {
@@ -1944,9 +2050,24 @@
     },
     {
       "type": "species",
+      "value": "Lactarius aurantiacus",
+      "matchSpecies": [
+        "Lactarius aurantiacus"
+      ]
+    },
+    {
+      "type": "species",
       "value": "Lactarius azonites",
       "matchSpecies": [
         "Lactarius azonites"
+      ]
+    },
+    {
+      "type": "species",
+      "value": "Lactarius bertillonii",
+      "matchSpecies": [
+        "Lactarius bertillonii",
+        "Lactifluus bertillonii"
       ]
     },
     {
@@ -1982,6 +2103,14 @@
       "value": "Lactarius scrobiculatus",
       "matchSpecies": [
         "Lactarius scrobiculatus"
+      ]
+    },
+    {
+      "type": "species",
+      "value": "Lactifluus bertillonii",
+      "matchSpecies": [
+        "Lactarius bertillonii",
+        "Lactifluus bertillonii"
       ]
     },
     {
@@ -2036,6 +2165,14 @@
       "matchSpecies": [
         "Collybia nuda",
         "Lepista nuda"
+      ]
+    },
+    {
+      "type": "species",
+      "value": "Lepista sordida",
+      "matchSpecies": [
+        "Collybia sordida",
+        "Lepista sordida"
       ]
     },
     {
@@ -2150,6 +2287,13 @@
       "value": "Melanoleuca subalpina",
       "matchSpecies": [
         "Melanoleuca subalpina"
+      ]
+    },
+    {
+      "type": "species",
+      "value": "Merulius tremellosus",
+      "matchSpecies": [
+        "Merulius tremellosus"
       ]
     },
     {
@@ -2380,6 +2524,13 @@
       "matchSpecies": [
         "Britzelmayria multipedata",
         "Psathyrella multipedata"
+      ]
+    },
+    {
+      "type": "species",
+      "value": "Pseudohydnum gelatinosum",
+      "matchSpecies": [
+        "Pseudohydnum gelatinosum"
       ]
     },
     {
@@ -2649,6 +2800,13 @@
     },
     {
       "type": "species",
+      "value": "Tephrocybe rancida",
+      "matchSpecies": [
+        "Tephrocybe rancida"
+      ]
+    },
+    {
+      "type": "species",
       "value": "Trametes cinnabarina",
       "matchSpecies": [
         "Pycnoporus cinnabarinus",
@@ -2751,6 +2909,14 @@
     },
     {
       "type": "species",
+      "value": "Xerocomellus pruinatus",
+      "matchSpecies": [
+        "Xerocomellus pruinatus",
+        "Xerocomus pruinatus"
+      ]
+    },
+    {
+      "type": "species",
       "value": "Xerocomus armeniacus",
       "matchSpecies": [
         "Xerocomus armeniacus"
@@ -2769,6 +2935,14 @@
       "value": "Xerocomus ferrugineus",
       "matchSpecies": [
         "Xerocomus ferrugineus"
+      ]
+    },
+    {
+      "type": "species",
+      "value": "Xerocomus pruinatus",
+      "matchSpecies": [
+        "Xerocomellus pruinatus",
+        "Xerocomus pruinatus"
       ]
     },
     {
@@ -2836,9 +3010,11 @@
         "Neoboletus erythropus",
         "Porphyrellus porphyrosporus",
         "Suillellus luridus",
+        "Xerocomellus pruinatus",
         "Xerocomus armeniacus",
         "Xerocomus badius",
-        "Xerocomus ferrugineus"
+        "Xerocomus ferrugineus",
+        "Xerocomus pruinatus"
       ]
     },
     {
@@ -2854,7 +3030,9 @@
       "matchSpecies": [
         "Clitocybe nebularis",
         "Collybia nuda",
-        "Lepista nuda"
+        "Collybia sordida",
+        "Lepista nuda",
+        "Lepista sordida"
       ]
     },
     {
@@ -2863,6 +3041,7 @@
       "matchSpecies": [
         "Calonarius saporatus",
         "Cortinarius anomalus",
+        "Cortinarius armeniacus",
         "Cortinarius orellanoides",
         "Cortinarius orellanoides var. speciosissimus",
         "Cortinarius orellanus",
@@ -2897,6 +3076,7 @@
       "type": "famiglia",
       "value": "Exidiaceae",
       "matchSpecies": [
+        "Pseudohydnum gelatinosum",
         "Pseudohydnum gelatinosum f. fuscum"
       ]
     },
@@ -2905,7 +3085,8 @@
       "value": "Galerinaceae",
       "matchSpecies": [
         "Galerina stylifera",
-        "Galerina vittiformis"
+        "Galerina vittiformis",
+        "Gymnopilus penetrans"
       ]
     },
     {
@@ -2988,6 +3169,13 @@
     },
     {
       "type": "famiglia",
+      "value": "Hygrophoropsidaceae",
+      "matchSpecies": [
+        "Hygrophoropsis aurantiaca"
+      ]
+    },
+    {
+      "type": "famiglia",
       "value": "Hypoxylaceae",
       "matchSpecies": [
         "Hypoxylon fragiforme"
@@ -3035,7 +3223,8 @@
       "value": "Lyophyllaceae",
       "matchSpecies": [
         "Lyophyllum decastes",
-        "Lyophyllum fumosum"
+        "Lyophyllum fumosum",
+        "Tephrocybe rancida"
       ]
     },
     {
@@ -3050,6 +3239,13 @@
       "value": "Melanoleucaceae",
       "matchSpecies": [
         "Melanoleuca subalpina"
+      ]
+    },
+    {
+      "type": "famiglia",
+      "value": "Meruliaceae",
+      "matchSpecies": [
+        "Merulius tremellosus"
       ]
     },
     {
@@ -3199,12 +3395,15 @@
       "type": "famiglia",
       "value": "Russulaceae",
       "matchSpecies": [
+        "Lactarius aurantiacus",
         "Lactarius azonites",
+        "Lactarius bertillonii",
         "Lactarius blennius",
         "Lactarius deliciosus",
         "Lactarius deterrimus",
         "Lactarius salmonicolor",
         "Lactarius scrobiculatus",
+        "Lactifluus bertillonii",
         "Russula alutacea",
         "Russula amara",
         "Russula amoena",
@@ -3238,6 +3437,13 @@
       "value": "Sclerotiniaceae",
       "matchSpecies": [
         "Dumontinia tuberosa"
+      ]
+    },
+    {
+      "type": "famiglia",
+      "value": "Squamanitaceae",
+      "matchSpecies": [
+        "Cystoderma amianthinum f. rugosoreticulatum"
       ]
     },
     {
@@ -3337,6 +3543,7 @@
         "Collybia erythropus",
         "Collybia fusipes",
         "Collybia nuda",
+        "Collybia sordida",
         "Coprinellus disseminatus",
         "Coprinellus micaceus",
         "Coprinopsis lagopus",
@@ -3345,6 +3552,7 @@
         "Coprinus lagopus",
         "Coprinus micaceus",
         "Cortinarius anomalus",
+        "Cortinarius armeniacus",
         "Cortinarius orellanoides",
         "Cortinarius orellanoides var. speciosissimus",
         "Cortinarius orellanus",
@@ -3355,6 +3563,8 @@
         "Cortinarius venetus",
         "Cortinarius violaceus",
         "Crucibulum laeve",
+        "Cyathus striatus",
+        "Cystoderma amianthinum f. rugosoreticulatum",
         "Cystoderma granulosum",
         "Cystodermella granulosa",
         "Echinoderma asperum",
@@ -3365,6 +3575,7 @@
         "Galactopus galopus",
         "Galerina stylifera",
         "Galerina vittiformis",
+        "Gymnopilus penetrans",
         "Gymnopus erythropus",
         "Gymnopus fusipes",
         "Hebeloma crustuliniforme",
@@ -3396,6 +3607,7 @@
         "Lepista glaucocana",
         "Lepista inversa",
         "Lepista nuda",
+        "Lepista sordida",
         "Leucoagaricus bresadolae",
         "Leucocybe connata",
         "Lycoperdon echinatum",
@@ -3437,6 +3649,7 @@
         "Singerocybe phaeophthalma",
         "Stropharia aeruginosa",
         "Stropharia cyanea",
+        "Tephrocybe rancida",
         "Tricholoma myomyces",
         "Tricholoma portentosum",
         "Tricholoma saponaceum",
@@ -3457,6 +3670,7 @@
         "Auricularia auricula-judae",
         "Auricularia mesenterica",
         "Hirneola auricula-judae",
+        "Pseudohydnum gelatinosum",
         "Pseudohydnum gelatinosum f. fuscum"
       ]
     },
@@ -3475,6 +3689,7 @@
         "Cyanoboletus pulverulentus",
         "Gomphidius glutinosus",
         "Hemileccinum depilatum",
+        "Hygrophoropsis aurantiaca",
         "Imleria badia",
         "Neoboletus erythropus",
         "Paxillus involutus",
@@ -3485,9 +3700,11 @@
         "Suillus cavipes",
         "Suillus grevillei",
         "Suillus viscidus",
+        "Xerocomellus pruinatus",
         "Xerocomus armeniacus",
         "Xerocomus badius",
-        "Xerocomus ferrugineus"
+        "Xerocomus ferrugineus",
+        "Xerocomus pruinatus"
       ]
     },
     {
@@ -3573,6 +3790,7 @@
         "Cyanosporus caesius",
         "Ganoderma adspersum",
         "Ischnoderma benzoinum",
+        "Merulius tremellosus",
         "Panus conchatus",
         "Perenniporia fraxinea",
         "Phaeolus schweinitzii",
@@ -3592,12 +3810,15 @@
       "value": "Russulales",
       "matchSpecies": [
         "Auriscalpium vulgare",
+        "Lactarius aurantiacus",
         "Lactarius azonites",
+        "Lactarius bertillonii",
         "Lactarius blennius",
         "Lactarius deliciosus",
         "Lactarius deterrimus",
         "Lactarius salmonicolor",
         "Lactarius scrobiculatus",
+        "Lactifluus bertillonii",
         "Russula alutacea",
         "Russula amara",
         "Russula amoena",
@@ -3684,6 +3905,7 @@
         "Collybia erythropus",
         "Collybia fusipes",
         "Collybia nuda",
+        "Collybia sordida",
         "Coprinellus disseminatus",
         "Coprinellus micaceus",
         "Coprinopsis lagopus",
@@ -3692,6 +3914,7 @@
         "Coprinus lagopus",
         "Coprinus micaceus",
         "Cortinarius anomalus",
+        "Cortinarius armeniacus",
         "Cortinarius orellanoides",
         "Cortinarius orellanoides var. speciosissimus",
         "Cortinarius orellanus",
@@ -3705,6 +3928,8 @@
         "Crucibulum laeve",
         "Cyanoboletus pulverulentus",
         "Cyanosporus caesius",
+        "Cyathus striatus",
+        "Cystoderma amianthinum f. rugosoreticulatum",
         "Cystoderma granulosum",
         "Cystodermella granulosa",
         "Echinoderma asperum",
@@ -3719,6 +3944,7 @@
         "Gloeophyllum odoratum",
         "Gomphidius glutinosus",
         "Gomphus clavatus",
+        "Gymnopilus penetrans",
         "Gymnopus erythropus",
         "Gymnopus fusipes",
         "Hebeloma crustuliniforme",
@@ -3730,6 +3956,7 @@
         "Hygrocybe calyptriformis",
         "Hygrocybe conica",
         "Hygronarius renidens",
+        "Hygrophoropsis aurantiaca",
         "Hygrophorus agathosmus",
         "Hygrophorus chrysodon",
         "Hygrophorus eburneus",
@@ -3749,12 +3976,15 @@
         "Laccaria amethystina",
         "Laccaria bicolor",
         "Laccaria laccata",
+        "Lactarius aurantiacus",
         "Lactarius azonites",
+        "Lactarius bertillonii",
         "Lactarius blennius",
         "Lactarius deliciosus",
         "Lactarius deterrimus",
         "Lactarius salmonicolor",
         "Lactarius scrobiculatus",
+        "Lactifluus bertillonii",
         "Lepiota aspera",
         "Lepiota cristata",
         "Lepiota magnispora",
@@ -3762,6 +3992,7 @@
         "Lepista glaucocana",
         "Lepista inversa",
         "Lepista nuda",
+        "Lepista sordida",
         "Leucoagaricus bresadolae",
         "Leucocybe connata",
         "Lycoperdon echinatum",
@@ -3776,6 +4007,7 @@
         "Marasmius cohaerens",
         "Marasmius scorodonius",
         "Melanoleuca subalpina",
+        "Merulius tremellosus",
         "Mycena epipterygia",
         "Mycena galericulata",
         "Mycena galopus",
@@ -3807,6 +4039,7 @@
         "Psathyrella bipellis",
         "Psathyrella corrugis",
         "Psathyrella multipedata",
+        "Pseudohydnum gelatinosum",
         "Pseudohydnum gelatinosum f. fuscum",
         "Pseudosperma rimosum",
         "Pycnoporus cinnabarinus",
@@ -3842,6 +4075,7 @@
         "Suillus cavipes",
         "Suillus grevillei",
         "Suillus viscidus",
+        "Tephrocybe rancida",
         "Trametes cinnabarina",
         "Trametes versicolor",
         "Tricholoma myomyces",
@@ -3856,9 +4090,11 @@
         "Tricholomopsis rutilans",
         "Vanderbylia fraxinea",
         "Volvariella murinella",
+        "Xerocomellus pruinatus",
         "Xerocomus armeniacus",
         "Xerocomus badius",
-        "Xerocomus ferrugineus"
+        "Xerocomus ferrugineus",
+        "Xerocomus pruinatus"
       ]
     },
     {
@@ -3988,6 +4224,7 @@
         "Collybia erythropus",
         "Collybia fusipes",
         "Collybia nuda",
+        "Collybia sordida",
         "Coprinellus disseminatus",
         "Coprinellus micaceus",
         "Coprinopsis lagopus",
@@ -3996,6 +4233,7 @@
         "Coprinus lagopus",
         "Coprinus micaceus",
         "Cortinarius anomalus",
+        "Cortinarius armeniacus",
         "Cortinarius orellanoides",
         "Cortinarius orellanoides var. speciosissimus",
         "Cortinarius orellanus",
@@ -4009,6 +4247,8 @@
         "Crucibulum laeve",
         "Cyanoboletus pulverulentus",
         "Cyanosporus caesius",
+        "Cyathus striatus",
+        "Cystoderma amianthinum f. rugosoreticulatum",
         "Cystoderma granulosum",
         "Cystodermella granulosa",
         "Dacrymyces stillatus",
@@ -4024,6 +4264,7 @@
         "Gloeophyllum odoratum",
         "Gomphidius glutinosus",
         "Gomphus clavatus",
+        "Gymnopilus penetrans",
         "Gymnopus erythropus",
         "Gymnopus fusipes",
         "Hebeloma crustuliniforme",
@@ -4035,6 +4276,7 @@
         "Hygrocybe calyptriformis",
         "Hygrocybe conica",
         "Hygronarius renidens",
+        "Hygrophoropsis aurantiaca",
         "Hygrophorus agathosmus",
         "Hygrophorus chrysodon",
         "Hygrophorus eburneus",
@@ -4054,12 +4296,15 @@
         "Laccaria amethystina",
         "Laccaria bicolor",
         "Laccaria laccata",
+        "Lactarius aurantiacus",
         "Lactarius azonites",
+        "Lactarius bertillonii",
         "Lactarius blennius",
         "Lactarius deliciosus",
         "Lactarius deterrimus",
         "Lactarius salmonicolor",
         "Lactarius scrobiculatus",
+        "Lactifluus bertillonii",
         "Lepiota aspera",
         "Lepiota cristata",
         "Lepiota magnispora",
@@ -4067,6 +4312,7 @@
         "Lepista glaucocana",
         "Lepista inversa",
         "Lepista nuda",
+        "Lepista sordida",
         "Leucoagaricus bresadolae",
         "Leucocybe connata",
         "Lycoperdon echinatum",
@@ -4081,6 +4327,7 @@
         "Marasmius cohaerens",
         "Marasmius scorodonius",
         "Melanoleuca subalpina",
+        "Merulius tremellosus",
         "Mycena epipterygia",
         "Mycena galericulata",
         "Mycena galopus",
@@ -4112,6 +4359,7 @@
         "Psathyrella bipellis",
         "Psathyrella corrugis",
         "Psathyrella multipedata",
+        "Pseudohydnum gelatinosum",
         "Pseudohydnum gelatinosum f. fuscum",
         "Pseudosperma rimosum",
         "Pycnoporus cinnabarinus",
@@ -4147,6 +4395,7 @@
         "Suillus cavipes",
         "Suillus grevillei",
         "Suillus viscidus",
+        "Tephrocybe rancida",
         "Trametes cinnabarina",
         "Trametes versicolor",
         "Tricholoma myomyces",
@@ -4161,9 +4410,11 @@
         "Tricholomopsis rutilans",
         "Vanderbylia fraxinea",
         "Volvariella murinella",
+        "Xerocomellus pruinatus",
         "Xerocomus armeniacus",
         "Xerocomus badius",
-        "Xerocomus ferrugineus"
+        "Xerocomus ferrugineus",
+        "Xerocomus pruinatus"
       ]
     },
     {
@@ -4238,6 +4489,7 @@
         "Collybia erythropus",
         "Collybia fusipes",
         "Collybia nuda",
+        "Collybia sordida",
         "Coprinellus disseminatus",
         "Coprinellus micaceus",
         "Coprinopsis lagopus",
@@ -4246,6 +4498,7 @@
         "Coprinus lagopus",
         "Coprinus micaceus",
         "Cortinarius anomalus",
+        "Cortinarius armeniacus",
         "Cortinarius orellanoides",
         "Cortinarius orellanoides var. speciosissimus",
         "Cortinarius orellanus",
@@ -4259,6 +4512,8 @@
         "Crucibulum laeve",
         "Cyanoboletus pulverulentus",
         "Cyanosporus caesius",
+        "Cyathus striatus",
+        "Cystoderma amianthinum f. rugosoreticulatum",
         "Cystoderma granulosum",
         "Cystodermella granulosa",
         "Dacrymyces stillatus",
@@ -4275,6 +4530,7 @@
         "Gloeophyllum odoratum",
         "Gomphidius glutinosus",
         "Gomphus clavatus",
+        "Gymnopilus penetrans",
         "Gymnopus erythropus",
         "Gymnopus fusipes",
         "Hebeloma crustuliniforme",
@@ -4289,6 +4545,7 @@
         "Hygrocybe calyptriformis",
         "Hygrocybe conica",
         "Hygronarius renidens",
+        "Hygrophoropsis aurantiaca",
         "Hygrophorus agathosmus",
         "Hygrophorus chrysodon",
         "Hygrophorus eburneus",
@@ -4309,12 +4566,15 @@
         "Laccaria amethystina",
         "Laccaria bicolor",
         "Laccaria laccata",
+        "Lactarius aurantiacus",
         "Lactarius azonites",
+        "Lactarius bertillonii",
         "Lactarius blennius",
         "Lactarius deliciosus",
         "Lactarius deterrimus",
         "Lactarius salmonicolor",
         "Lactarius scrobiculatus",
+        "Lactifluus bertillonii",
         "Lepiota aspera",
         "Lepiota cristata",
         "Lepiota magnispora",
@@ -4322,6 +4582,7 @@
         "Lepista glaucocana",
         "Lepista inversa",
         "Lepista nuda",
+        "Lepista sordida",
         "Leucoagaricus bresadolae",
         "Leucocybe connata",
         "Lycoperdon echinatum",
@@ -4336,6 +4597,7 @@
         "Marasmius cohaerens",
         "Marasmius scorodonius",
         "Melanoleuca subalpina",
+        "Merulius tremellosus",
         "Mycena epipterygia",
         "Mycena galericulata",
         "Mycena galopus",
@@ -4367,6 +4629,7 @@
         "Psathyrella bipellis",
         "Psathyrella corrugis",
         "Psathyrella multipedata",
+        "Pseudohydnum gelatinosum",
         "Pseudohydnum gelatinosum f. fuscum",
         "Pseudosperma rimosum",
         "Pycnoporus cinnabarinus",
@@ -4403,6 +4666,7 @@
         "Suillus cavipes",
         "Suillus grevillei",
         "Suillus viscidus",
+        "Tephrocybe rancida",
         "Trametes cinnabarina",
         "Trametes versicolor",
         "Tricholoma myomyces",
@@ -4417,9 +4681,11 @@
         "Tricholomopsis rutilans",
         "Vanderbylia fraxinea",
         "Volvariella murinella",
+        "Xerocomellus pruinatus",
         "Xerocomus armeniacus",
         "Xerocomus badius",
-        "Xerocomus ferrugineus"
+        "Xerocomus ferrugineus",
+        "Xerocomus pruinatus"
       ]
     },
     {

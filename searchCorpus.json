@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-29T17:05:51.244Z",
+  "generatedAt": "2026-12-01T01:16:01.598Z",
   "corpus": [
     {
       "type": "genus",
@@ -654,6 +654,7 @@
         "Calonarius saporatus",
         "Calonarius splendens",
         "Cortinarius anomalus",
+        "Cortinarius armeniacus",
         "Cortinarius atrovirens",
         "Cortinarius bolaris",
         "Cortinarius brunneus",
@@ -784,6 +785,7 @@
       "value": "Cystoderma",
       "matchSpecies": [
         "Cystoderma amianthinum",
+        "Cystoderma amianthinum f. rugosoreticulatum",
         "Cystoderma granulosum",
         "Cystoderma terryi",
         "Cystodermella granulosa",
@@ -1343,6 +1345,7 @@
         "Lactarius aurantiacus",
         "Lactarius azonites",
         "Lactarius badiosanguineus",
+        "Lactarius bertillonii",
         "Lactarius blennius",
         "Lactarius deliciosus",
         "Lactarius deterrimus",
@@ -1364,6 +1367,7 @@
         "Lactarius violascens",
         "Lactarius volemus",
         "Lactarius zonarioides",
+        "Lactifluus bertillonii",
         "Lactifluus glaucescens",
         "Lactifluus piperatus",
         "Lactifluus volemus"
@@ -1373,9 +1377,11 @@
       "type": "genus",
       "value": "Lactifluus",
       "matchSpecies": [
+        "Lactarius bertillonii",
         "Lactarius glaucescens",
         "Lactarius piperatus",
         "Lactarius volemus",
+        "Lactifluus bertillonii",
         "Lactifluus glaucescens",
         "Lactifluus piperatus",
         "Lactifluus volemus"
@@ -1640,6 +1646,13 @@
         "Melanoleuca grammopodia",
         "Melanoleuca melaleuca",
         "Melanoleuca subalpina"
+      ]
+    },
+    {
+      "type": "genus",
+      "value": "Merulius",
+      "matchSpecies": [
+        "Merulius tremellosus"
       ]
     },
     {
@@ -2533,6 +2546,7 @@
       "type": "genus",
       "value": "Volvariella",
       "matchSpecies": [
+        "Volvariella caesiotincta",
         "Volvariella murinella"
       ]
     },
@@ -3967,6 +3981,13 @@
     },
     {
       "type": "species",
+      "value": "Cortinarius armeniacus",
+      "matchSpecies": [
+        "Cortinarius armeniacus"
+      ]
+    },
+    {
+      "type": "species",
       "value": "Cortinarius atrovirens",
       "matchSpecies": [
         "Calonarius atrovirens",
@@ -4382,6 +4403,13 @@
       "value": "Cystoderma amianthinum",
       "matchSpecies": [
         "Cystoderma amianthinum"
+      ]
+    },
+    {
+      "type": "species",
+      "value": "Cystoderma amianthinum f. rugosoreticulatum",
+      "matchSpecies": [
+        "Cystoderma amianthinum f. rugosoreticulatum"
       ]
     },
     {
@@ -5454,6 +5482,14 @@
     },
     {
       "type": "species",
+      "value": "Lactarius bertillonii",
+      "matchSpecies": [
+        "Lactarius bertillonii",
+        "Lactifluus bertillonii"
+      ]
+    },
+    {
+      "type": "species",
       "value": "Lactarius blennius",
       "matchSpecies": [
         "Lactarius blennius"
@@ -5600,6 +5636,14 @@
       "value": "Lactarius zonarioides",
       "matchSpecies": [
         "Lactarius zonarioides"
+      ]
+    },
+    {
+      "type": "species",
+      "value": "Lactifluus bertillonii",
+      "matchSpecies": [
+        "Lactarius bertillonii",
+        "Lactifluus bertillonii"
       ]
     },
     {
@@ -6190,6 +6234,13 @@
       "value": "Melanoleuca subalpina",
       "matchSpecies": [
         "Melanoleuca subalpina"
+      ]
+    },
+    {
+      "type": "species",
+      "value": "Merulius tremellosus",
+      "matchSpecies": [
+        "Merulius tremellosus"
       ]
     },
     {
@@ -8097,6 +8148,13 @@
     },
     {
       "type": "species",
+      "value": "Volvariella caesiotincta",
+      "matchSpecies": [
+        "Volvariella caesiotincta"
+      ]
+    },
+    {
+      "type": "species",
       "value": "Volvariella murinella",
       "matchSpecies": [
         "Volvariella murinella"
@@ -8465,6 +8523,7 @@
         "Calonarius saporatus",
         "Calonarius splendens",
         "Cortinarius anomalus",
+        "Cortinarius armeniacus",
         "Cortinarius atrovirens",
         "Cortinarius bolaris",
         "Cortinarius brunneus",
@@ -8935,6 +8994,13 @@
     },
     {
       "type": "famiglia",
+      "value": "Meruliaceae",
+      "matchSpecies": [
+        "Merulius tremellosus"
+      ]
+    },
+    {
+      "type": "famiglia",
       "value": "Morchellaceae",
       "matchSpecies": [
         "Morchella elata",
@@ -9243,6 +9309,7 @@
         "Lactarius aurantiacus",
         "Lactarius azonites",
         "Lactarius badiosanguineus",
+        "Lactarius bertillonii",
         "Lactarius blennius",
         "Lactarius deliciosus",
         "Lactarius deterrimus",
@@ -9264,6 +9331,7 @@
         "Lactarius violascens",
         "Lactarius volemus",
         "Lactarius zonarioides",
+        "Lactifluus bertillonii",
         "Lactifluus glaucescens",
         "Lactifluus piperatus",
         "Lactifluus volemus",
@@ -9373,7 +9441,8 @@
       "type": "famiglia",
       "value": "Squamanitaceae",
       "matchSpecies": [
-        "Cystoderma amianthinum"
+        "Cystoderma amianthinum",
+        "Cystoderma amianthinum f. rugosoreticulatum"
       ]
     },
     {
@@ -9536,6 +9605,7 @@
       "type": "famiglia",
       "value": "Volvariellaceae",
       "matchSpecies": [
+        "Volvariella caesiotincta",
         "Volvariella murinella"
       ]
     },
@@ -9683,6 +9753,7 @@
         "Coprinus micaceus",
         "Coprinus plicatilis",
         "Cortinarius anomalus",
+        "Cortinarius armeniacus",
         "Cortinarius atrovirens",
         "Cortinarius bolaris",
         "Cortinarius brunneus",
@@ -9732,6 +9803,7 @@
         "Cyclocybe cylindracea",
         "Cystinarius crassus",
         "Cystoderma amianthinum",
+        "Cystoderma amianthinum f. rugosoreticulatum",
         "Cystoderma granulosum",
         "Cystoderma terryi",
         "Cystodermella granulosa",
@@ -9986,6 +10058,7 @@
         "Utraria mollis",
         "Utraria umbrina",
         "Vascellum pratense",
+        "Volvariella caesiotincta",
         "Volvariella murinella",
         "Xeromphalina campanella",
         "Xerula badia",
@@ -10295,6 +10368,7 @@
         "Laetiporus sulphureus",
         "Laricifomes officinalis",
         "Lentinus tigrinus",
+        "Merulius tremellosus",
         "Neofavolus alveolaris",
         "Panus conchatus",
         "Perenniporia fraxinea",
@@ -10342,6 +10416,7 @@
         "Lactarius aurantiacus",
         "Lactarius azonites",
         "Lactarius badiosanguineus",
+        "Lactarius bertillonii",
         "Lactarius blennius",
         "Lactarius deliciosus",
         "Lactarius deterrimus",
@@ -10363,6 +10438,7 @@
         "Lactarius violascens",
         "Lactarius volemus",
         "Lactarius zonarioides",
+        "Lactifluus bertillonii",
         "Lactifluus glaucescens",
         "Lactifluus piperatus",
         "Lactifluus volemus",
@@ -10649,6 +10725,7 @@
         "Coprinus micaceus",
         "Coprinus plicatilis",
         "Cortinarius anomalus",
+        "Cortinarius armeniacus",
         "Cortinarius atrovirens",
         "Cortinarius bolaris",
         "Cortinarius brunneus",
@@ -10705,6 +10782,7 @@
         "Cyclocybe cylindracea",
         "Cystinarius crassus",
         "Cystoderma amianthinum",
+        "Cystoderma amianthinum f. rugosoreticulatum",
         "Cystoderma granulosum",
         "Cystoderma terryi",
         "Cystodermella granulosa",
@@ -10829,6 +10907,7 @@
         "Lactarius aurantiacus",
         "Lactarius azonites",
         "Lactarius badiosanguineus",
+        "Lactarius bertillonii",
         "Lactarius blennius",
         "Lactarius deliciosus",
         "Lactarius deterrimus",
@@ -10850,6 +10929,7 @@
         "Lactarius violascens",
         "Lactarius volemus",
         "Lactarius zonarioides",
+        "Lactifluus bertillonii",
         "Lactifluus glaucescens",
         "Lactifluus piperatus",
         "Lactifluus volemus",
@@ -10925,6 +11005,7 @@
         "Melanoleuca grammopodia",
         "Melanoleuca melaleuca",
         "Melanoleuca subalpina",
+        "Merulius tremellosus",
         "Micromphale perforans",
         "Mucidula mucida",
         "Mutinus elegans",
@@ -11168,6 +11249,7 @@
         "Utraria umbrina",
         "Vanderbylia fraxinea",
         "Vascellum pratense",
+        "Volvariella caesiotincta",
         "Volvariella murinella",
         "Xerocomellus chrysenteron",
         "Xerocomellus pruinatus",
@@ -11534,6 +11616,7 @@
         "Coprinus micaceus",
         "Coprinus plicatilis",
         "Cortinarius anomalus",
+        "Cortinarius armeniacus",
         "Cortinarius atrovirens",
         "Cortinarius bolaris",
         "Cortinarius brunneus",
@@ -11590,6 +11673,7 @@
         "Cyclocybe cylindracea",
         "Cystinarius crassus",
         "Cystoderma amianthinum",
+        "Cystoderma amianthinum f. rugosoreticulatum",
         "Cystoderma granulosum",
         "Cystoderma terryi",
         "Cystodermella granulosa",
@@ -11717,6 +11801,7 @@
         "Lactarius aurantiacus",
         "Lactarius azonites",
         "Lactarius badiosanguineus",
+        "Lactarius bertillonii",
         "Lactarius blennius",
         "Lactarius deliciosus",
         "Lactarius deterrimus",
@@ -11738,6 +11823,7 @@
         "Lactarius violascens",
         "Lactarius volemus",
         "Lactarius zonarioides",
+        "Lactifluus bertillonii",
         "Lactifluus glaucescens",
         "Lactifluus piperatus",
         "Lactifluus volemus",
@@ -11813,6 +11899,7 @@
         "Melanoleuca grammopodia",
         "Melanoleuca melaleuca",
         "Melanoleuca subalpina",
+        "Merulius tremellosus",
         "Micromphale perforans",
         "Mucidula mucida",
         "Mutinus elegans",
@@ -12058,6 +12145,7 @@
         "Utraria umbrina",
         "Vanderbylia fraxinea",
         "Vascellum pratense",
+        "Volvariella caesiotincta",
         "Volvariella murinella",
         "Xerocomellus chrysenteron",
         "Xerocomellus pruinatus",
@@ -12274,6 +12362,7 @@
         "Coprinus plicatilis",
         "Cordyceps capitata",
         "Cortinarius anomalus",
+        "Cortinarius armeniacus",
         "Cortinarius atrovirens",
         "Cortinarius bolaris",
         "Cortinarius brunneus",
@@ -12330,6 +12419,7 @@
         "Cyclocybe cylindracea",
         "Cystinarius crassus",
         "Cystoderma amianthinum",
+        "Cystoderma amianthinum f. rugosoreticulatum",
         "Cystoderma granulosum",
         "Cystoderma terryi",
         "Cystodermella granulosa",
@@ -12470,6 +12560,7 @@
         "Lactarius aurantiacus",
         "Lactarius azonites",
         "Lactarius badiosanguineus",
+        "Lactarius bertillonii",
         "Lactarius blennius",
         "Lactarius deliciosus",
         "Lactarius deterrimus",
@@ -12491,6 +12582,7 @@
         "Lactarius violascens",
         "Lactarius volemus",
         "Lactarius zonarioides",
+        "Lactifluus bertillonii",
         "Lactifluus glaucescens",
         "Lactifluus piperatus",
         "Lactifluus volemus",
@@ -12568,6 +12660,7 @@
         "Melanoleuca grammopodia",
         "Melanoleuca melaleuca",
         "Melanoleuca subalpina",
+        "Merulius tremellosus",
         "Micromphale perforans",
         "Midotis lingua",
         "Morchella elata",
@@ -12825,6 +12918,7 @@
         "Utraria umbrina",
         "Vanderbylia fraxinea",
         "Vascellum pratense",
+        "Volvariella caesiotincta",
         "Volvariella murinella",
         "Xerocomellus chrysenteron",
         "Xerocomellus pruinatus",

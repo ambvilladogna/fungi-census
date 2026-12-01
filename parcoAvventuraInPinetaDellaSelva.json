@@ -1,8 +1,8 @@
 {
   "title": "Parco Avventura in Pineta della Selva",
-  "generatedAt": "2026-11-24T01:15:48.066Z",
-  "totalSpecies": 29,
-  "totalSamples": 44,
+  "generatedAt": "2026-12-01T01:16:01.499Z",
+  "totalSpecies": 46,
+  "totalSamples": 67,
   "species": [
     {
       "genus": "Armillaria",
@@ -19,6 +19,15 @@
       "authority": "(Fr.) Singer 1938"
     },
     {
+      "genus": "Boletinus",
+      "species": "cavipes",
+      "fullName": "Boletinus cavipes",
+      "lineage": "regno: Fungi > phylum: Basidiomycota > classe: Agaricomycetes > ordine: Boletales > famiglia: Suillaceae",
+      "authority": "(Klotzsch) Kalchbr. 1867",
+      "currentName": "Suillus cavipes",
+      "currentAuthority": "(Klotzsch) A.H. Sm. & Thiers 1964"
+    },
+    {
       "genus": "Boletus",
       "species": "erythropus",
       "fullName": "Boletus erythropus",
@@ -28,11 +37,45 @@
       "currentAuthority": "(Pers.) Bertolini & Papetti 2026"
     },
     {
+      "genus": "Cantharellus",
+      "species": "tubaeformis",
+      "fullName": "Cantharellus tubaeformis",
+      "lineage": "regno: Fungi > phylum: Basidiomycota > classe: Agaricomycetes > ordine: Cantharellales > famiglia: Hydnaceae",
+      "authority": "Fr. 1821",
+      "currentName": "Craterellus tubaeformis",
+      "currentAuthority": "(Fr.) Quél. 1888"
+    },
+    {
       "genus": "Chroogomphus",
       "species": "rutilus",
       "fullName": "Chroogomphus rutilus",
       "lineage": "regno: Fungi > phylum: Basidiomycota > classe: Agaricomycetes > ordine: Boletales > famiglia: Gomphidiaceae",
       "authority": "(Schaeff.) O.K. Mill. 1964"
+    },
+    {
+      "genus": "Clavulina",
+      "species": "coralloides",
+      "fullName": "Clavulina coralloides",
+      "lineage": "regno: Fungi > phylum: Basidiomycota > classe: Agaricomycetes > ordine: Cantharellales > famiglia: Hydnaceae",
+      "authority": "(L.) J. Schröt. 1888"
+    },
+    {
+      "genus": "Clavulina",
+      "species": "cristata",
+      "fullName": "Clavulina cristata",
+      "lineage": "regno: Fungi > phylum: Basidiomycota > classe: Agaricomycetes > ordine: Cantharellales > famiglia: Hydnaceae",
+      "authority": "(Holmsk.) J. Schröt. 1888",
+      "currentName": "Clavulina coralloides",
+      "currentAuthority": "(L.) J. Schröt. 1888"
+    },
+    {
+      "genus": "Clitocybe",
+      "species": "clavipes",
+      "fullName": "Clitocybe clavipes",
+      "lineage": "regno: Fungi > phylum: Basidiomycota > classe: Agaricomycetes > ordine: Agaricales > famiglia: Hygrophoraceae",
+      "authority": "(Pers.) P. Kumm. 1871",
+      "currentName": "Ampulloclitocybe clavipes",
+      "currentAuthority": "(Pers.) Redhead, Lutzoni, Moncalvo & Vilgalys 2002"
     },
     {
       "genus": "Clitopilus",
@@ -61,10 +104,38 @@
     },
     {
       "genus": "Cortinarius",
+      "species": "armeniacus",
+      "fullName": "Cortinarius armeniacus",
+      "lineage": "regno: Fungi > phylum: Basidiomycota > classe: Agaricomycetes > ordine: Agaricales > famiglia: Cortinariaceae",
+      "authority": "(Schaeff.) Zaw. 1835"
+    },
+    {
+      "genus": "Cortinarius",
       "species": "venetus",
       "fullName": "Cortinarius venetus",
       "lineage": "regno: Fungi > phylum: Basidiomycota > classe: Agaricomycetes > ordine: Agaricales > famiglia: Cortinariaceae",
       "authority": "(Fr.) Fr. 1838"
+    },
+    {
+      "genus": "Craterellus",
+      "species": "tubaeformis",
+      "fullName": "Craterellus tubaeformis",
+      "lineage": "regno: Fungi > phylum: Basidiomycota > classe: Agaricomycetes > ordine: Cantharellales > famiglia: Hydnaceae",
+      "authority": "(Fr.) Quél. 1888"
+    },
+    {
+      "genus": "Cyathus",
+      "species": "striatus",
+      "fullName": "Cyathus striatus",
+      "lineage": "regno: Fungi > phylum: Basidiomycota > classe: Agaricomycetes > ordine: Agaricales",
+      "authority": "Willd. 1787"
+    },
+    {
+      "genus": "Cystoderma",
+      "species": "amianthinum f. rugosoreticulatum",
+      "fullName": "Cystoderma amianthinum f. rugosoreticulatum",
+      "lineage": "regno: Fungi > phylum: Basidiomycota > classe: Agaricomycetes > ordine: Agaricales > famiglia: Squamanitaceae",
+      "authority": "(F. Lorinser) A.H. Sm. & Singer 1945"
     },
     {
       "genus": "Cystoderma",
@@ -88,6 +159,13 @@
       "fullName": "Galerina stylifera",
       "lineage": "regno: Fungi > phylum: Basidiomycota > classe: Agaricomycetes > ordine: Agaricales > famiglia: Galerinaceae",
       "authority": "(G.F. Atk.) A.H. Sm. & Singer 1958"
+    },
+    {
+      "genus": "Gymnopilus",
+      "species": "penetrans",
+      "fullName": "Gymnopilus penetrans",
+      "lineage": "regno: Fungi > phylum: Basidiomycota > classe: Agaricomycetes > ordine: Agaricales > famiglia: Galerinaceae",
+      "authority": "(Fr.) Murrill 1912"
     },
     {
       "genus": "Hebeloma",
@@ -134,6 +212,20 @@
       "authority": "(Scop.) Cooke 1884"
     },
     {
+      "genus": "Lactarius",
+      "species": "aurantiacus",
+      "fullName": "Lactarius aurantiacus",
+      "lineage": "regno: Fungi > phylum: Basidiomycota > classe: Agaricomycetes > ordine: Russulales > famiglia: Russulaceae",
+      "authority": "(Pers.) Gray 1821"
+    },
+    {
+      "genus": "Lactarius",
+      "species": "deliciosus",
+      "fullName": "Lactarius deliciosus",
+      "lineage": "regno: Fungi > phylum: Basidiomycota > classe: Agaricomycetes > ordine: Russulales > famiglia: Russulaceae",
+      "authority": "(L.) Gray 1821"
+    },
+    {
       "genus": "Lycogala",
       "species": "epidendrum",
       "fullName": "Lycogala epidendrum",
@@ -155,6 +247,13 @@
       "authority": "(Vittad.) Singer 1951",
       "currentName": "Chlorophyllum rhacodes",
       "currentAuthority": "(Vittad.) Vellinga 2002"
+    },
+    {
+      "genus": "Merulius",
+      "species": "tremellosus",
+      "fullName": "Merulius tremellosus",
+      "lineage": "regno: Fungi > phylum: Basidiomycota > classe: Agaricomycetes > ordine: Polyporales > famiglia: Meruliaceae",
+      "authority": "Fr. 1821"
     },
     {
       "genus": "Mycena",
@@ -185,11 +284,27 @@
       "authority": "(Schaeff.) P. Kumm. 1871"
     },
     {
+      "genus": "Postia",
+      "species": "caesia",
+      "fullName": "Postia caesia",
+      "lineage": "regno: Fungi > phylum: Basidiomycota > classe: Agaricomycetes > ordine: Polyporales > famiglia: Polyporaceae",
+      "authority": "(Schrad.) P. Karst. 1881",
+      "currentName": "Cyanosporus caesius",
+      "currentAuthority": "(Schrad.) McGinty 1909"
+    },
+    {
       "genus": "Psathyrella",
       "species": "corrugis",
       "fullName": "Psathyrella corrugis",
       "lineage": "regno: Fungi > phylum: Basidiomycota > classe: Agaricomycetes > ordine: Agaricales > famiglia: Psathyrellaceae",
       "authority": "(Pers.) Konrad & Maubl. 1949"
+    },
+    {
+      "genus": "Pseudohydnum",
+      "species": "gelatinosum",
+      "fullName": "Pseudohydnum gelatinosum",
+      "lineage": "regno: Fungi > phylum: Basidiomycota > classe: Agaricomycetes > ordine: Auriculariales > famiglia: Exidiaceae",
+      "authority": "(Scop.) P. Karst. 1868"
     },
     {
       "genus": "Russula",
@@ -208,11 +323,25 @@
       "authority": "(L.) Fr. 1838"
     },
     {
+      "genus": "Tephrocybe",
+      "species": "rancida",
+      "fullName": "Tephrocybe rancida",
+      "lineage": "regno: Fungi > phylum: Basidiomycota > classe: Agaricomycetes > ordine: Agaricales > famiglia: Lyophyllaceae",
+      "authority": "(Fr.) Donk 1962"
+    },
+    {
       "genus": "Tricholoma",
       "species": "portentosum",
       "fullName": "Tricholoma portentosum",
       "lineage": "regno: Fungi > phylum: Basidiomycota > classe: Agaricomycetes > ordine: Agaricales > famiglia: Tricholomataceae",
       "authority": "(Fr.) Quél. 1873"
+    },
+    {
+      "genus": "Tricholomopsis",
+      "species": "decora",
+      "fullName": "Tricholomopsis decora",
+      "lineage": "regno: Fungi > phylum: Basidiomycota > classe: Agaricomycetes > ordine: Agaricales",
+      "authority": "(Fr.) Singer 1939"
     },
     {
       "genus": "Tricholomopsis",

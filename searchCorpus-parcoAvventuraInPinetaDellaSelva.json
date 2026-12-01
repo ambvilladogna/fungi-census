@@ -1,6 +1,14 @@
 {
-  "generatedAt": "2026-11-24T01:15:48.169Z",
+  "generatedAt": "2026-12-01T01:16:01.612Z",
   "corpus": [
+    {
+      "type": "genus",
+      "value": "Ampulloclitocybe",
+      "matchSpecies": [
+        "Ampulloclitocybe clavipes",
+        "Clitocybe clavipes"
+      ]
+    },
     {
       "type": "genus",
       "value": "Armillaria",
@@ -17,10 +25,26 @@
     },
     {
       "type": "genus",
+      "value": "Boletinus",
+      "matchSpecies": [
+        "Boletinus cavipes",
+        "Suillus cavipes"
+      ]
+    },
+    {
+      "type": "genus",
       "value": "Boletus",
       "matchSpecies": [
         "Boletus erythropus",
         "Neoboletus erythropus"
+      ]
+    },
+    {
+      "type": "genus",
+      "value": "Cantharellus",
+      "matchSpecies": [
+        "Cantharellus tubaeformis",
+        "Craterellus tubaeformis"
       ]
     },
     {
@@ -36,6 +60,22 @@
       "value": "Chroogomphus",
       "matchSpecies": [
         "Chroogomphus rutilus"
+      ]
+    },
+    {
+      "type": "genus",
+      "value": "Clavulina",
+      "matchSpecies": [
+        "Clavulina coralloides",
+        "Clavulina cristata"
+      ]
+    },
+    {
+      "type": "genus",
+      "value": "Clitocybe",
+      "matchSpecies": [
+        "Ampulloclitocybe clavipes",
+        "Clitocybe clavipes"
       ]
     },
     {
@@ -73,13 +113,38 @@
       "type": "genus",
       "value": "Cortinarius",
       "matchSpecies": [
+        "Cortinarius armeniacus",
         "Cortinarius venetus"
+      ]
+    },
+    {
+      "type": "genus",
+      "value": "Craterellus",
+      "matchSpecies": [
+        "Cantharellus tubaeformis",
+        "Craterellus tubaeformis"
+      ]
+    },
+    {
+      "type": "genus",
+      "value": "Cyanosporus",
+      "matchSpecies": [
+        "Cyanosporus caesius",
+        "Postia caesia"
+      ]
+    },
+    {
+      "type": "genus",
+      "value": "Cyathus",
+      "matchSpecies": [
+        "Cyathus striatus"
       ]
     },
     {
       "type": "genus",
       "value": "Cystoderma",
       "matchSpecies": [
+        "Cystoderma amianthinum f. rugosoreticulatum",
         "Cystoderma granulosum",
         "Cystodermella granulosa"
       ]
@@ -104,6 +169,13 @@
       "value": "Galerina",
       "matchSpecies": [
         "Galerina stylifera"
+      ]
+    },
+    {
+      "type": "genus",
+      "value": "Gymnopilus",
+      "matchSpecies": [
+        "Gymnopilus penetrans"
       ]
     },
     {
@@ -138,6 +210,14 @@
     },
     {
       "type": "genus",
+      "value": "Lactarius",
+      "matchSpecies": [
+        "Lactarius aurantiacus",
+        "Lactarius deliciosus"
+      ]
+    },
+    {
+      "type": "genus",
       "value": "Lycogala",
       "matchSpecies": [
         "Lycogala epidendrum"
@@ -156,6 +236,13 @@
       "matchSpecies": [
         "Chlorophyllum rhacodes",
         "Macrolepiota rhacodes"
+      ]
+    },
+    {
+      "type": "genus",
+      "value": "Merulius",
+      "matchSpecies": [
+        "Merulius tremellosus"
       ]
     },
     {
@@ -190,9 +277,24 @@
     },
     {
       "type": "genus",
+      "value": "Postia",
+      "matchSpecies": [
+        "Cyanosporus caesius",
+        "Postia caesia"
+      ]
+    },
+    {
+      "type": "genus",
       "value": "Psathyrella",
       "matchSpecies": [
         "Psathyrella corrugis"
+      ]
+    },
+    {
+      "type": "genus",
+      "value": "Pseudohydnum",
+      "matchSpecies": [
+        "Pseudohydnum gelatinosum"
       ]
     },
     {
@@ -214,6 +316,21 @@
     },
     {
       "type": "genus",
+      "value": "Suillus",
+      "matchSpecies": [
+        "Boletinus cavipes",
+        "Suillus cavipes"
+      ]
+    },
+    {
+      "type": "genus",
+      "value": "Tephrocybe",
+      "matchSpecies": [
+        "Tephrocybe rancida"
+      ]
+    },
+    {
+      "type": "genus",
       "value": "Tricholoma",
       "matchSpecies": [
         "Tricholoma portentosum"
@@ -223,7 +340,16 @@
       "type": "genus",
       "value": "Tricholomopsis",
       "matchSpecies": [
+        "Tricholomopsis decora",
         "Tricholomopsis rutilans"
+      ]
+    },
+    {
+      "type": "species",
+      "value": "Ampulloclitocybe clavipes",
+      "matchSpecies": [
+        "Ampulloclitocybe clavipes",
+        "Clitocybe clavipes"
       ]
     },
     {
@@ -242,10 +368,26 @@
     },
     {
       "type": "species",
+      "value": "Boletinus cavipes",
+      "matchSpecies": [
+        "Boletinus cavipes",
+        "Suillus cavipes"
+      ]
+    },
+    {
+      "type": "species",
       "value": "Boletus erythropus",
       "matchSpecies": [
         "Boletus erythropus",
         "Neoboletus erythropus"
+      ]
+    },
+    {
+      "type": "species",
+      "value": "Cantharellus tubaeformis",
+      "matchSpecies": [
+        "Cantharellus tubaeformis",
+        "Craterellus tubaeformis"
       ]
     },
     {
@@ -261,6 +403,30 @@
       "value": "Chroogomphus rutilus",
       "matchSpecies": [
         "Chroogomphus rutilus"
+      ]
+    },
+    {
+      "type": "species",
+      "value": "Clavulina coralloides",
+      "matchSpecies": [
+        "Clavulina coralloides",
+        "Clavulina cristata"
+      ]
+    },
+    {
+      "type": "species",
+      "value": "Clavulina cristata",
+      "matchSpecies": [
+        "Clavulina coralloides",
+        "Clavulina cristata"
+      ]
+    },
+    {
+      "type": "species",
+      "value": "Clitocybe clavipes",
+      "matchSpecies": [
+        "Ampulloclitocybe clavipes",
+        "Clitocybe clavipes"
       ]
     },
     {
@@ -296,9 +462,46 @@
     },
     {
       "type": "species",
+      "value": "Cortinarius armeniacus",
+      "matchSpecies": [
+        "Cortinarius armeniacus"
+      ]
+    },
+    {
+      "type": "species",
       "value": "Cortinarius venetus",
       "matchSpecies": [
         "Cortinarius venetus"
+      ]
+    },
+    {
+      "type": "species",
+      "value": "Craterellus tubaeformis",
+      "matchSpecies": [
+        "Cantharellus tubaeformis",
+        "Craterellus tubaeformis"
+      ]
+    },
+    {
+      "type": "species",
+      "value": "Cyanosporus caesius",
+      "matchSpecies": [
+        "Cyanosporus caesius",
+        "Postia caesia"
+      ]
+    },
+    {
+      "type": "species",
+      "value": "Cyathus striatus",
+      "matchSpecies": [
+        "Cyathus striatus"
+      ]
+    },
+    {
+      "type": "species",
+      "value": "Cystoderma amianthinum f. rugosoreticulatum",
+      "matchSpecies": [
+        "Cystoderma amianthinum f. rugosoreticulatum"
       ]
     },
     {
@@ -329,6 +532,13 @@
       "value": "Galerina stylifera",
       "matchSpecies": [
         "Galerina stylifera"
+      ]
+    },
+    {
+      "type": "species",
+      "value": "Gymnopilus penetrans",
+      "matchSpecies": [
+        "Gymnopilus penetrans"
       ]
     },
     {
@@ -377,6 +587,20 @@
     },
     {
       "type": "species",
+      "value": "Lactarius aurantiacus",
+      "matchSpecies": [
+        "Lactarius aurantiacus"
+      ]
+    },
+    {
+      "type": "species",
+      "value": "Lactarius deliciosus",
+      "matchSpecies": [
+        "Lactarius deliciosus"
+      ]
+    },
+    {
+      "type": "species",
       "value": "Lycogala epidendrum",
       "matchSpecies": [
         "Lycogala epidendrum"
@@ -395,6 +619,13 @@
       "matchSpecies": [
         "Chlorophyllum rhacodes",
         "Macrolepiota rhacodes"
+      ]
+    },
+    {
+      "type": "species",
+      "value": "Merulius tremellosus",
+      "matchSpecies": [
+        "Merulius tremellosus"
       ]
     },
     {
@@ -435,9 +666,24 @@
     },
     {
       "type": "species",
+      "value": "Postia caesia",
+      "matchSpecies": [
+        "Cyanosporus caesius",
+        "Postia caesia"
+      ]
+    },
+    {
+      "type": "species",
       "value": "Psathyrella corrugis",
       "matchSpecies": [
         "Psathyrella corrugis"
+      ]
+    },
+    {
+      "type": "species",
+      "value": "Pseudohydnum gelatinosum",
+      "matchSpecies": [
+        "Pseudohydnum gelatinosum"
       ]
     },
     {
@@ -473,9 +719,31 @@
     },
     {
       "type": "species",
+      "value": "Suillus cavipes",
+      "matchSpecies": [
+        "Boletinus cavipes",
+        "Suillus cavipes"
+      ]
+    },
+    {
+      "type": "species",
+      "value": "Tephrocybe rancida",
+      "matchSpecies": [
+        "Tephrocybe rancida"
+      ]
+    },
+    {
+      "type": "species",
       "value": "Tricholoma portentosum",
       "matchSpecies": [
         "Tricholoma portentosum"
+      ]
+    },
+    {
+      "type": "species",
+      "value": "Tricholomopsis decora",
+      "matchSpecies": [
+        "Tricholomopsis decora"
       ]
     },
     {
@@ -505,6 +773,7 @@
       "type": "famiglia",
       "value": "Cortinariaceae",
       "matchSpecies": [
+        "Cortinarius armeniacus",
         "Cortinarius venetus"
       ]
     },
@@ -524,9 +793,17 @@
     },
     {
       "type": "famiglia",
+      "value": "Exidiaceae",
+      "matchSpecies": [
+        "Pseudohydnum gelatinosum"
+      ]
+    },
+    {
+      "type": "famiglia",
       "value": "Galerinaceae",
       "matchSpecies": [
-        "Galerina stylifera"
+        "Galerina stylifera",
+        "Gymnopilus penetrans"
       ]
     },
     {
@@ -540,6 +817,10 @@
       "type": "famiglia",
       "value": "Hydnaceae",
       "matchSpecies": [
+        "Cantharellus tubaeformis",
+        "Clavulina coralloides",
+        "Clavulina cristata",
+        "Craterellus tubaeformis",
         "Hydnum rufescens"
       ]
     },
@@ -553,9 +834,31 @@
     },
     {
       "type": "famiglia",
+      "value": "Hygrophoraceae",
+      "matchSpecies": [
+        "Ampulloclitocybe clavipes",
+        "Clitocybe clavipes"
+      ]
+    },
+    {
+      "type": "famiglia",
       "value": "Lycoperdaceae",
       "matchSpecies": [
         "Lycoperdon perlatum"
+      ]
+    },
+    {
+      "type": "famiglia",
+      "value": "Lyophyllaceae",
+      "matchSpecies": [
+        "Tephrocybe rancida"
+      ]
+    },
+    {
+      "type": "famiglia",
+      "value": "Meruliaceae",
+      "matchSpecies": [
+        "Merulius tremellosus"
       ]
     },
     {
@@ -597,6 +900,14 @@
     },
     {
       "type": "famiglia",
+      "value": "Polyporaceae",
+      "matchSpecies": [
+        "Cyanosporus caesius",
+        "Postia caesia"
+      ]
+    },
+    {
+      "type": "famiglia",
       "value": "Psathyrellaceae",
       "matchSpecies": [
         "Coprinopsis lagopus",
@@ -615,9 +926,18 @@
       "type": "famiglia",
       "value": "Russulaceae",
       "matchSpecies": [
+        "Lactarius aurantiacus",
+        "Lactarius deliciosus",
         "Russula amara",
         "Russula caerulea",
         "Russula integra"
+      ]
+    },
+    {
+      "type": "famiglia",
+      "value": "Squamanitaceae",
+      "matchSpecies": [
+        "Cystoderma amianthinum f. rugosoreticulatum"
       ]
     },
     {
@@ -631,6 +951,14 @@
     },
     {
       "type": "famiglia",
+      "value": "Suillaceae",
+      "matchSpecies": [
+        "Boletinus cavipes",
+        "Suillus cavipes"
+      ]
+    },
+    {
+      "type": "famiglia",
       "value": "Tricholomataceae",
       "matchSpecies": [
         "Tricholoma portentosum"
@@ -640,17 +968,23 @@
       "type": "ordine",
       "value": "Agaricales",
       "matchSpecies": [
+        "Ampulloclitocybe clavipes",
         "Armillaria ostoyae",
         "Baeospora myosura",
         "Chlorophyllum rhacodes",
+        "Clitocybe clavipes",
         "Clitopilus prunulus",
         "Collybia butyracea",
         "Coprinopsis lagopus",
         "Coprinus lagopus",
+        "Cortinarius armeniacus",
         "Cortinarius venetus",
+        "Cyathus striatus",
+        "Cystoderma amianthinum f. rugosoreticulatum",
         "Cystoderma granulosum",
         "Cystodermella granulosa",
         "Galerina stylifera",
+        "Gymnopilus penetrans",
         "Hebeloma crustuliniforme",
         "Hypholoma capnoides",
         "Hypholoma fasciculare",
@@ -664,23 +998,38 @@
         "Pluteus cervinus",
         "Psathyrella corrugis",
         "Rhodocollybia butyracea",
+        "Tephrocybe rancida",
         "Tricholoma portentosum",
+        "Tricholomopsis decora",
         "Tricholomopsis rutilans"
+      ]
+    },
+    {
+      "type": "ordine",
+      "value": "Auriculariales",
+      "matchSpecies": [
+        "Pseudohydnum gelatinosum"
       ]
     },
     {
       "type": "ordine",
       "value": "Boletales",
       "matchSpecies": [
+        "Boletinus cavipes",
         "Boletus erythropus",
         "Chroogomphus rutilus",
-        "Neoboletus erythropus"
+        "Neoboletus erythropus",
+        "Suillus cavipes"
       ]
     },
     {
       "type": "ordine",
       "value": "Cantharellales",
       "matchSpecies": [
+        "Cantharellus tubaeformis",
+        "Clavulina coralloides",
+        "Clavulina cristata",
+        "Craterellus tubaeformis",
         "Hydnum rufescens"
       ]
     },
@@ -700,8 +1049,19 @@
     },
     {
       "type": "ordine",
+      "value": "Polyporales",
+      "matchSpecies": [
+        "Cyanosporus caesius",
+        "Merulius tremellosus",
+        "Postia caesia"
+      ]
+    },
+    {
+      "type": "ordine",
       "value": "Russulales",
       "matchSpecies": [
+        "Lactarius aurantiacus",
+        "Lactarius deliciosus",
         "Russula amara",
         "Russula caerulea",
         "Russula integra"
@@ -711,38 +1071,58 @@
       "type": "classe",
       "value": "Agaricomycetes",
       "matchSpecies": [
+        "Ampulloclitocybe clavipes",
         "Armillaria ostoyae",
         "Baeospora myosura",
+        "Boletinus cavipes",
         "Boletus erythropus",
+        "Cantharellus tubaeformis",
         "Chlorophyllum rhacodes",
         "Chroogomphus rutilus",
+        "Clavulina coralloides",
+        "Clavulina cristata",
+        "Clitocybe clavipes",
         "Clitopilus prunulus",
         "Collybia butyracea",
         "Coprinopsis lagopus",
         "Coprinus lagopus",
+        "Cortinarius armeniacus",
         "Cortinarius venetus",
+        "Craterellus tubaeformis",
+        "Cyanosporus caesius",
+        "Cyathus striatus",
+        "Cystoderma amianthinum f. rugosoreticulatum",
         "Cystoderma granulosum",
         "Cystodermella granulosa",
         "Galerina stylifera",
+        "Gymnopilus penetrans",
         "Hebeloma crustuliniforme",
         "Hydnum rufescens",
         "Hypholoma capnoides",
         "Hypholoma fasciculare",
         "Laccaria affinis",
         "Laccaria laccata",
+        "Lactarius aurantiacus",
+        "Lactarius deliciosus",
         "Lycoperdon perlatum",
         "Macrolepiota rhacodes",
+        "Merulius tremellosus",
         "Mycena epipterygia",
         "Neoboletus erythropus",
         "Omphalina pyxidata",
         "Pluteus atromarginatus",
         "Pluteus cervinus",
+        "Postia caesia",
         "Psathyrella corrugis",
+        "Pseudohydnum gelatinosum",
         "Rhodocollybia butyracea",
         "Russula amara",
         "Russula caerulea",
         "Russula integra",
+        "Suillus cavipes",
+        "Tephrocybe rancida",
         "Tricholoma portentosum",
+        "Tricholomopsis decora",
         "Tricholomopsis rutilans"
       ]
     },
@@ -771,39 +1151,59 @@
       "type": "phylum",
       "value": "Basidiomycota",
       "matchSpecies": [
+        "Ampulloclitocybe clavipes",
         "Armillaria ostoyae",
         "Baeospora myosura",
+        "Boletinus cavipes",
         "Boletus erythropus",
+        "Cantharellus tubaeformis",
         "Chlorophyllum rhacodes",
         "Chroogomphus rutilus",
+        "Clavulina coralloides",
+        "Clavulina cristata",
+        "Clitocybe clavipes",
         "Clitopilus prunulus",
         "Collybia butyracea",
         "Coprinopsis lagopus",
         "Coprinus lagopus",
+        "Cortinarius armeniacus",
         "Cortinarius venetus",
+        "Craterellus tubaeformis",
+        "Cyanosporus caesius",
+        "Cyathus striatus",
+        "Cystoderma amianthinum f. rugosoreticulatum",
         "Cystoderma granulosum",
         "Cystodermella granulosa",
         "Dacrymyces stillatus",
         "Galerina stylifera",
+        "Gymnopilus penetrans",
         "Hebeloma crustuliniforme",
         "Hydnum rufescens",
         "Hypholoma capnoides",
         "Hypholoma fasciculare",
         "Laccaria affinis",
         "Laccaria laccata",
+        "Lactarius aurantiacus",
+        "Lactarius deliciosus",
         "Lycoperdon perlatum",
         "Macrolepiota rhacodes",
+        "Merulius tremellosus",
         "Mycena epipterygia",
         "Neoboletus erythropus",
         "Omphalina pyxidata",
         "Pluteus atromarginatus",
         "Pluteus cervinus",
+        "Postia caesia",
         "Psathyrella corrugis",
+        "Pseudohydnum gelatinosum",
         "Rhodocollybia butyracea",
         "Russula amara",
         "Russula caerulea",
         "Russula integra",
+        "Suillus cavipes",
+        "Tephrocybe rancida",
         "Tricholoma portentosum",
+        "Tricholomopsis decora",
         "Tricholomopsis rutilans"
       ]
     },
@@ -811,39 +1211,59 @@
       "type": "regno",
       "value": "Fungi",
       "matchSpecies": [
+        "Ampulloclitocybe clavipes",
         "Armillaria ostoyae",
         "Baeospora myosura",
+        "Boletinus cavipes",
         "Boletus erythropus",
+        "Cantharellus tubaeformis",
         "Chlorophyllum rhacodes",
         "Chroogomphus rutilus",
+        "Clavulina coralloides",
+        "Clavulina cristata",
+        "Clitocybe clavipes",
         "Clitopilus prunulus",
         "Collybia butyracea",
         "Coprinopsis lagopus",
         "Coprinus lagopus",
+        "Cortinarius armeniacus",
         "Cortinarius venetus",
+        "Craterellus tubaeformis",
+        "Cyanosporus caesius",
+        "Cyathus striatus",
+        "Cystoderma amianthinum f. rugosoreticulatum",
         "Cystoderma granulosum",
         "Cystodermella granulosa",
         "Dacrymyces stillatus",
         "Galerina stylifera",
+        "Gymnopilus penetrans",
         "Hebeloma crustuliniforme",
         "Hydnum rufescens",
         "Hypholoma capnoides",
         "Hypholoma fasciculare",
         "Laccaria affinis",
         "Laccaria laccata",
+        "Lactarius aurantiacus",
+        "Lactarius deliciosus",
         "Lycoperdon perlatum",
         "Macrolepiota rhacodes",
+        "Merulius tremellosus",
         "Mycena epipterygia",
         "Neoboletus erythropus",
         "Omphalina pyxidata",
         "Pluteus atromarginatus",
         "Pluteus cervinus",
+        "Postia caesia",
         "Psathyrella corrugis",
+        "Pseudohydnum gelatinosum",
         "Rhodocollybia butyracea",
         "Russula amara",
         "Russula caerulea",
         "Russula integra",
+        "Suillus cavipes",
+        "Tephrocybe rancida",
         "Tricholoma portentosum",
+        "Tricholomopsis decora",
         "Tricholomopsis rutilans"
       ]
     },
