@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-01T09:29:08.326Z",
+  "generatedAt": "2026-12-02T01:15:53.927Z",
   "totalSpecies": 632,
-  "totalSamples": 2454,
+  "totalSamples": 2455,
   "species": [
     {
       "genus": "Flammulina",
@@ -675,7 +675,7 @@
       "authority": "Romagn. ex Bon 1973",
       "currentName": "Tubaria furfuracea",
       "currentAuthority": "(Pers.) Gillet 1876",
-      "totalSamples": 4,
+      "totalSamples": 5,
       "monthlyCount": [
         0,
         1,
@@ -688,7 +688,7 @@
         0,
         0,
         0,
-        1
+        2
       ],
       "earliestDate": "02-15",
       "earliestDayOfYear": 46,
