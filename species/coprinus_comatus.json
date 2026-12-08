@@ -6,6 +6,14 @@
   "autoreCorrente": null,
   "campioniRaccolti": [
     {
+      "collectionDate": "2026-12-07",
+      "collector": "Fabio Locatelli",
+      "locality": "Riso, Gorno",
+      "localityCoordinates": "45.859485, 9.839440",
+      "habitat": "Abete rosso",
+      "determiner": "Fabio Locatelli"
+    },
+    {
       "collectionDate": "2026-10-27",
       "collector": "Pierino Bigoni",
       "locality": "San Rocco, Piario",
@@ -49,7 +57,7 @@
   "campioniExsiccata": [],
   "fenologia": {
     "raccoltaPiuPrecoce": "09-15",
-    "raccoltaPiuTarda": "11-10",
+    "raccoltaPiuTarda": "12-07",
     "campioniPerMese": [
       {
         "gen": 0
@@ -85,13 +93,13 @@
         "nov": 2
       },
       {
-        "dic": 0
+        "dic": 1
       }
     ]
   },
   "statistiche": {
-    "totaleCampioni": 5,
-    "campioniRaccolti": 5,
+    "totaleCampioni": 6,
+    "campioniRaccolti": 6,
     "campioniExsiccata": 0
   }
 }

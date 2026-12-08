@@ -6,6 +6,22 @@
   "autoreCorrente": "(Schaeff.) P. Kumm. 1871",
   "campioniRaccolti": [
     {
+      "collectionDate": "2026-12-07",
+      "collector": "Fabio Locatelli",
+      "locality": "Ponte selva",
+      "localityCoordinates": "41.247890, 13.939661",
+      "habitat": "Pino silvestre",
+      "determiner": "Fabio Locatelli"
+    },
+    {
+      "collectionDate": "2026-12-07",
+      "collector": "Fabio Locatelli",
+      "locality": "Riso, Gorno",
+      "localityCoordinates": "45.859485, 9.839440",
+      "habitat": "Abete rosso",
+      "determiner": "Fabio Locatelli"
+    },
+    {
       "collectionDate": "2026-11-16",
       "collector": "Pierino Bigoni",
       "locality": "Roccolo Sparpaì, Piario",
@@ -57,7 +73,7 @@
   "campioniExsiccata": [],
   "fenologia": {
     "raccoltaPiuPrecoce": "10-20",
-    "raccoltaPiuTarda": "11-16",
+    "raccoltaPiuTarda": "12-07",
     "campioniPerMese": [
       {
         "gen": 0
@@ -93,13 +109,13 @@
         "nov": 4
       },
       {
-        "dic": 0
+        "dic": 2
       }
     ]
   },
   "statistiche": {
-    "totaleCampioni": 6,
-    "campioniRaccolti": 6,
+    "totaleCampioni": 8,
+    "campioniRaccolti": 8,
     "campioniExsiccata": 0
   }
 }

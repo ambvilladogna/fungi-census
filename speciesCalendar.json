@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-03T01:15:32.414Z",
+  "generatedAt": "2026-12-08T01:15:40.418Z",
   "totalSpecies": 632,
-  "totalSamples": 2459,
+  "totalSamples": 2465,
   "species": [
     {
       "genus": "Flammulina",
@@ -9,7 +9,7 @@
       "fullName": "Flammulina velutipes",
       "lineage": "regno: Fungi > phylum: Basidiomycota > classe: Agaricomycetes > ordine: Agaricales > famiglia: Physalacriaceae",
       "authority": "(Curtis) Singer 1951",
-      "totalSamples": 12,
+      "totalSamples": 13,
       "monthlyCount": [
         2,
         0,
@@ -22,7 +22,7 @@
         0,
         0,
         7,
-        2
+        3
       ],
       "earliestDate": "01-26",
       "earliestDayOfYear": 26,
@@ -19523,7 +19523,7 @@
       "fullName": "Coprinus comatus",
       "lineage": "regno: Fungi > phylum: Basidiomycota > classe: Agaricomycetes > ordine: Agaricales > famiglia: Agaricaceae",
       "authority": "(O.F. Müll.) Pers. 1797",
-      "totalSamples": 5,
+      "totalSamples": 6,
       "monthlyCount": [
         0,
         0,
@@ -19536,7 +19536,7 @@
         2,
         1,
         2,
-        0
+        1
       ],
       "earliestDate": "09-15",
       "earliestDayOfYear": 258,
@@ -19549,15 +19549,15 @@
         "determiner": "Pierino Bigoni",
         "_tipo": "raccolto"
       },
-      "latestDate": "11-10",
-      "latestDayOfYear": 315,
+      "latestDate": "12-07",
+      "latestDayOfYear": 342,
       "latestSample": {
-        "collectionDate": "2025-11-10",
-        "collector": "Angelo Fraschina",
-        "locality": "Spiazzi, Gromo",
-        "localityCoordinates": "45.970802, 9.963785",
-        "habitat": "Bosco misto abete bianco e abete rosso",
-        "determiner": "Pierino Bigoni",
+        "collectionDate": "2026-12-07",
+        "collector": "Fabio Locatelli",
+        "locality": "Riso, Gorno",
+        "localityCoordinates": "45.859485, 9.839440",
+        "habitat": "Abete rosso",
+        "determiner": "Fabio Locatelli",
         "_tipo": "raccolto"
       }
     },
@@ -25079,7 +25079,7 @@
       "authority": "(Pers.) J.E. Lange 1933",
       "currentName": "Tricholoma terreum",
       "currentAuthority": "(Schaeff.) P. Kumm. 1871",
-      "totalSamples": 6,
+      "totalSamples": 8,
       "monthlyCount": [
         0,
         0,
@@ -25092,7 +25092,7 @@
         0,
         2,
         4,
-        0
+        2
       ],
       "earliestDate": "10-20",
       "earliestDayOfYear": 293,
@@ -25105,15 +25105,15 @@
         "determiner": "Angelo Ballabeni",
         "_tipo": "raccolto"
       },
-      "latestDate": "11-16",
-      "latestDayOfYear": 321,
+      "latestDate": "12-07",
+      "latestDayOfYear": 342,
       "latestSample": {
-        "collectionDate": "2026-11-16",
-        "collector": "Lisa Gambarini",
-        "locality": "Montagnina, Ponte della Selva, Ponte Nossa",
-        "localityCoordinates": "45.86675, 9.89950",
-        "habitat": "Bosco misto conifere e latifoglie",
-        "determiner": "Pierino Bigoni",
+        "collectionDate": "2026-12-07",
+        "collector": "Fabio Locatelli",
+        "locality": "Riso, Gorno",
+        "localityCoordinates": "45.859485, 9.839440",
+        "habitat": "Abete rosso",
+        "determiner": "Fabio Locatelli",
         "_tipo": "raccolto"
       }
     },
@@ -25123,7 +25123,7 @@
       "fullName": "Tricholoma terreum",
       "lineage": "regno: Fungi > phylum: Basidiomycota > classe: Agaricomycetes > ordine: Agaricales > famiglia: Tricholomataceae",
       "authority": "(Schaeff.) P. Kumm. 1871",
-      "totalSamples": 6,
+      "totalSamples": 8,
       "monthlyCount": [
         0,
         0,
@@ -25136,7 +25136,7 @@
         0,
         2,
         4,
-        0
+        2
       ],
       "earliestDate": "10-20",
       "earliestDayOfYear": 293,
@@ -25149,15 +25149,15 @@
         "determiner": "Angelo Ballabeni",
         "_tipo": "raccolto"
       },
-      "latestDate": "11-16",
-      "latestDayOfYear": 321,
+      "latestDate": "12-07",
+      "latestDayOfYear": 342,
       "latestSample": {
-        "collectionDate": "2026-11-16",
-        "collector": "Lisa Gambarini",
-        "locality": "Montagnina, Ponte della Selva, Ponte Nossa",
-        "localityCoordinates": "45.86675, 9.89950",
-        "habitat": "Bosco misto conifere e latifoglie",
-        "determiner": "Pierino Bigoni",
+        "collectionDate": "2026-12-07",
+        "collector": "Fabio Locatelli",
+        "locality": "Riso, Gorno",
+        "localityCoordinates": "45.859485, 9.839440",
+        "habitat": "Abete rosso",
+        "determiner": "Fabio Locatelli",
         "_tipo": "raccolto"
       }
     },

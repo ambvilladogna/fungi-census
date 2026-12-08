@@ -6,6 +6,14 @@
   "autoreCorrente": null,
   "campioniRaccolti": [
     {
+      "collectionDate": "2026-12-07",
+      "collector": "Fabio Locatelli",
+      "locality": "Riso, Gorno",
+      "localityCoordinates": "45.859485, 9.839440",
+      "habitat": "Ceppaia di latifoglie",
+      "determiner": "Fabio Locatelli"
+    },
+    {
       "collectionDate": "2026-11-23",
       "collector": "Pietro Centenari",
       "locality": "Zenier, Rovetta",
@@ -141,13 +149,13 @@
         "nov": 7
       },
       {
-        "dic": 2
+        "dic": 3
       }
     ]
   },
   "statistiche": {
-    "totaleCampioni": 12,
-    "campioniRaccolti": 12,
+    "totaleCampioni": 13,
+    "campioniRaccolti": 13,
     "campioniExsiccata": 0
   }
 }
